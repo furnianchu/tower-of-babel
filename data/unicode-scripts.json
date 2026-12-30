@@ -1,0 +1,2642 @@
+[
+ {
+  "id": 2,
+  "name": "LATIN",
+  "short": "LATN",
+  "first_cp": 65,
+  "samples": [
+   "A",
+   "B",
+   "C"
+  ],
+  "cps": [
+   65,
+   66,
+   67
+  ]
+ },
+ {
+  "id": 3,
+  "name": "BOPOMOFO",
+  "short": "BOPO",
+  "first_cp": 746,
+  "samples": [
+   "˪",
+   "˫",
+   "ㄅ"
+  ],
+  "cps": [
+   746,
+   747,
+   12549
+  ]
+ },
+ {
+  "id": 5,
+  "name": "GREEK",
+  "short": "GREK",
+  "first_cp": 880,
+  "samples": [
+   "Ͱ",
+   "ͱ",
+   "Ͳ"
+  ],
+  "cps": [
+   880,
+   881,
+   882
+  ]
+ },
+ {
+  "id": 6,
+  "name": "COPTIC",
+  "short": "COPT",
+  "first_cp": 994,
+  "samples": [
+   "Ϣ",
+   "ϣ",
+   "Ϥ"
+  ],
+  "cps": [
+   994,
+   995,
+   996
+  ]
+ },
+ {
+  "id": 7,
+  "name": "CYRILLIC",
+  "short": "CYRL",
+  "first_cp": 1024,
+  "samples": [
+   "Ѐ",
+   "Ё",
+   "Ђ"
+  ],
+  "cps": [
+   1024,
+   1025,
+   1026
+  ]
+ },
+ {
+  "id": 8,
+  "name": "ARMENIAN",
+  "short": "ARMN",
+  "first_cp": 1329,
+  "samples": [
+   "Ա",
+   "Բ",
+   "Գ"
+  ],
+  "cps": [
+   1329,
+   1330,
+   1331
+  ]
+ },
+ {
+  "id": 9,
+  "name": "HEBREW",
+  "short": "HEBR",
+  "first_cp": 1425,
+  "samples": [
+   "־",
+   "׀",
+   "׃"
+  ],
+  "cps": [
+   1470,
+   1472,
+   1475
+  ]
+ },
+ {
+  "id": 10,
+  "name": "ARABIC",
+  "short": "ARAB",
+  "first_cp": 1536,
+  "samples": [
+   "؆",
+   "؇",
+   "؈"
+  ],
+  "cps": [
+   1542,
+   1543,
+   1544
+  ]
+ },
+ {
+  "id": 11,
+  "name": "SYRIAC",
+  "short": "SYRC",
+  "first_cp": 1792,
+  "samples": [
+   "܀",
+   "܁",
+   "܂"
+  ],
+  "cps": [
+   1792,
+   1793,
+   1794
+  ]
+ },
+ {
+  "id": 12,
+  "name": "THAANA",
+  "short": "THAA",
+  "first_cp": 1920,
+  "samples": [
+   "ހ",
+   "ށ",
+   "ނ"
+  ],
+  "cps": [
+   1920,
+   1921,
+   1922
+  ]
+ },
+ {
+  "id": 13,
+  "name": "NKO",
+  "short": "NKOO",
+  "first_cp": 1984,
+  "samples": [
+   "߀",
+   "߁",
+   "߂"
+  ],
+  "cps": [
+   1984,
+   1985,
+   1986
+  ]
+ },
+ {
+  "id": 14,
+  "name": "SAMARITAN",
+  "short": "SAMR",
+  "first_cp": 2048,
+  "samples": [
+   "ࠀ",
+   "ࠁ",
+   "ࠂ"
+  ],
+  "cps": [
+   2048,
+   2049,
+   2050
+  ]
+ },
+ {
+  "id": 15,
+  "name": "MANDAIC",
+  "short": "MAND",
+  "first_cp": 2112,
+  "samples": [
+   "ࡀ",
+   "ࡁ",
+   "ࡂ"
+  ],
+  "cps": [
+   2112,
+   2113,
+   2114
+  ]
+ },
+ {
+  "id": 16,
+  "name": "DEVANAGARI",
+  "short": "DEVA",
+  "first_cp": 2304,
+  "samples": [
+   "ऄ",
+   "अ",
+   "आ"
+  ],
+  "cps": [
+   2308,
+   2309,
+   2310
+  ]
+ },
+ {
+  "id": 17,
+  "name": "BENGALI",
+  "short": "BENG",
+  "first_cp": 2432,
+  "samples": [
+   "ঀ",
+   "অ",
+   "আ"
+  ],
+  "cps": [
+   2432,
+   2437,
+   2438
+  ]
+ },
+ {
+  "id": 18,
+  "name": "GURMUKHI",
+  "short": "GURU",
+  "first_cp": 2561,
+  "samples": [
+   "ਅ",
+   "ਆ",
+   "ਇ"
+  ],
+  "cps": [
+   2565,
+   2566,
+   2567
+  ]
+ },
+ {
+  "id": 19,
+  "name": "GUJARATI",
+  "short": "GUJR",
+  "first_cp": 2689,
+  "samples": [
+   "અ",
+   "આ",
+   "ઇ"
+  ],
+  "cps": [
+   2693,
+   2694,
+   2695
+  ]
+ },
+ {
+  "id": 20,
+  "name": "ORIYA",
+  "short": "ORYA",
+  "first_cp": 2817,
+  "samples": [
+   "ଅ",
+   "ଆ",
+   "ଇ"
+  ],
+  "cps": [
+   2821,
+   2822,
+   2823
+  ]
+ },
+ {
+  "id": 21,
+  "name": "TAMIL",
+  "short": "TAML",
+  "first_cp": 2946,
+  "samples": [
+   "ஃ",
+   "அ",
+   "ஆ"
+  ],
+  "cps": [
+   2947,
+   2949,
+   2950
+  ]
+ },
+ {
+  "id": 22,
+  "name": "TELUGU",
+  "short": "TELU",
+  "first_cp": 3072,
+  "samples": [
+   "అ",
+   "ఆ",
+   "ఇ"
+  ],
+  "cps": [
+   3077,
+   3078,
+   3079
+  ]
+ },
+ {
+  "id": 23,
+  "name": "KANNADA",
+  "short": "KNDA",
+  "first_cp": 3200,
+  "samples": [
+   "ಀ",
+   "಄",
+   "ಅ"
+  ],
+  "cps": [
+   3200,
+   3204,
+   3205
+  ]
+ },
+ {
+  "id": 24,
+  "name": "MALAYALAM",
+  "short": "MLYM",
+  "first_cp": 3328,
+  "samples": [
+   "ഄ",
+   "അ",
+   "ആ"
+  ],
+  "cps": [
+   3332,
+   3333,
+   3334
+  ]
+ },
+ {
+  "id": 25,
+  "name": "SINHALA",
+  "short": "SINH",
+  "first_cp": 3457,
+  "samples": [
+   "අ",
+   "ආ",
+   "ඇ"
+  ],
+  "cps": [
+   3461,
+   3462,
+   3463
+  ]
+ },
+ {
+  "id": 27,
+  "name": "LAO",
+  "short": "LAOO",
+  "first_cp": 3713,
+  "samples": [
+   "ກ",
+   "ຂ",
+   "ຄ"
+  ],
+  "cps": [
+   3713,
+   3714,
+   3716
+  ]
+ },
+ {
+  "id": 28,
+  "name": "TIBETAN",
+  "short": "TIBT",
+  "first_cp": 3840,
+  "samples": [
+   "ༀ",
+   "༁",
+   "༂"
+  ],
+  "cps": [
+   3840,
+   3841,
+   3842
+  ]
+ },
+ {
+  "id": 29,
+  "name": "MYANMAR",
+  "short": "MYMR",
+  "first_cp": 4096,
+  "samples": [
+   "က",
+   "ခ",
+   "ဂ"
+  ],
+  "cps": [
+   4096,
+   4097,
+   4098
+  ]
+ },
+ {
+  "id": 30,
+  "name": "GEORGIAN",
+  "short": "GEOR",
+  "first_cp": 4256,
+  "samples": [
+   "Ⴀ",
+   "Ⴁ",
+   "Ⴂ"
+  ],
+  "cps": [
+   4256,
+   4257,
+   4258
+  ]
+ },
+ {
+  "id": 31,
+  "name": "HANGUL",
+  "short": "HANG",
+  "first_cp": 4352,
+  "samples": [
+   "ᄀ",
+   "ᄁ",
+   "ᄂ"
+  ],
+  "cps": [
+   4352,
+   4353,
+   4354
+  ]
+ },
+ {
+  "id": 32,
+  "name": "ETHIOPIC",
+  "short": "ETHI",
+  "first_cp": 4608,
+  "samples": [
+   "ሀ",
+   "ሁ",
+   "ሂ"
+  ],
+  "cps": [
+   4608,
+   4609,
+   4610
+  ]
+ },
+ {
+  "id": 33,
+  "name": "CHEROKEE",
+  "short": "CHER",
+  "first_cp": 5024,
+  "samples": [
+   "Ꭰ",
+   "Ꭱ",
+   "Ꭲ"
+  ],
+  "cps": [
+   5024,
+   5025,
+   5026
+  ]
+ },
+ {
+  "id": 34,
+  "name": "CANADIANABORIGINAL",
+  "short": "CANS",
+  "first_cp": 5120,
+  "samples": [
+   "᐀",
+   "ᐁ",
+   "ᐂ"
+  ],
+  "cps": [
+   5120,
+   5121,
+   5122
+  ]
+ },
+ {
+  "id": 35,
+  "name": "OGHAM",
+  "short": "OGAM",
+  "first_cp": 5760,
+  "samples": [
+   "ᚁ",
+   "ᚂ",
+   "ᚃ"
+  ],
+  "cps": [
+   5761,
+   5762,
+   5763
+  ]
+ },
+ {
+  "id": 36,
+  "name": "RUNIC",
+  "short": "RUNR",
+  "first_cp": 5792,
+  "samples": [
+   "ᚠ",
+   "ᚡ",
+   "ᚢ"
+  ],
+  "cps": [
+   5792,
+   5793,
+   5794
+  ]
+ },
+ {
+  "id": 37,
+  "name": "TAGALOG",
+  "short": "TGLG",
+  "first_cp": 5888,
+  "samples": [
+   "ᜀ",
+   "ᜁ",
+   "ᜂ"
+  ],
+  "cps": [
+   5888,
+   5889,
+   5890
+  ]
+ },
+ {
+  "id": 38,
+  "name": "HANUNOO",
+  "short": "HANO",
+  "first_cp": 5920,
+  "samples": [
+   "ᜠ",
+   "ᜡ",
+   "ᜢ"
+  ],
+  "cps": [
+   5920,
+   5921,
+   5922
+  ]
+ },
+ {
+  "id": 39,
+  "name": "BUHID",
+  "short": "BUHD",
+  "first_cp": 5952,
+  "samples": [
+   "ᝀ",
+   "ᝁ",
+   "ᝂ"
+  ],
+  "cps": [
+   5952,
+   5953,
+   5954
+  ]
+ },
+ {
+  "id": 40,
+  "name": "TAGBANWA",
+  "short": "TAGB",
+  "first_cp": 5984,
+  "samples": [
+   "ᝠ",
+   "ᝡ",
+   "ᝢ"
+  ],
+  "cps": [
+   5984,
+   5985,
+   5986
+  ]
+ },
+ {
+  "id": 41,
+  "name": "KHMER",
+  "short": "KHMR",
+  "first_cp": 6016,
+  "samples": [
+   "ក",
+   "ខ",
+   "គ"
+  ],
+  "cps": [
+   6016,
+   6017,
+   6018
+  ]
+ },
+ {
+  "id": 42,
+  "name": "MONGOLIAN",
+  "short": "MONG",
+  "first_cp": 6144,
+  "samples": [
+   "᠀",
+   "᠁",
+   "᠄"
+  ],
+  "cps": [
+   6144,
+   6145,
+   6148
+  ]
+ },
+ {
+  "id": 43,
+  "name": "LIMBU",
+  "short": "LIMB",
+  "first_cp": 6400,
+  "samples": [
+   "ᤀ",
+   "ᤁ",
+   "ᤂ"
+  ],
+  "cps": [
+   6400,
+   6401,
+   6402
+  ]
+ },
+ {
+  "id": 44,
+  "name": "TAILE",
+  "short": "TALE",
+  "first_cp": 6480,
+  "samples": [
+   "ᥐ",
+   "ᥑ",
+   "ᥒ"
+  ],
+  "cps": [
+   6480,
+   6481,
+   6482
+  ]
+ },
+ {
+  "id": 45,
+  "name": "NEWTAILUE",
+  "short": "TALU",
+  "first_cp": 6528,
+  "samples": [
+   "ᦀ",
+   "ᦁ",
+   "ᦂ"
+  ],
+  "cps": [
+   6528,
+   6529,
+   6530
+  ]
+ },
+ {
+  "id": 46,
+  "name": "BUGINESE",
+  "short": "BUGI",
+  "first_cp": 6656,
+  "samples": [
+   "ᨀ",
+   "ᨁ",
+   "ᨂ"
+  ],
+  "cps": [
+   6656,
+   6657,
+   6658
+  ]
+ },
+ {
+  "id": 47,
+  "name": "TAITHAM",
+  "short": "LANA",
+  "first_cp": 6688,
+  "samples": [
+   "ᨠ",
+   "ᨡ",
+   "ᨢ"
+  ],
+  "cps": [
+   6688,
+   6689,
+   6690
+  ]
+ },
+ {
+  "id": 48,
+  "name": "BALINESE",
+  "short": "BALI",
+  "first_cp": 6912,
+  "samples": [
+   "ᬅ",
+   "ᬆ",
+   "ᬇ"
+  ],
+  "cps": [
+   6917,
+   6918,
+   6919
+  ]
+ },
+ {
+  "id": 49,
+  "name": "SUNDANESE",
+  "short": "SUND",
+  "first_cp": 7040,
+  "samples": [
+   "ᮃ",
+   "ᮄ",
+   "ᮅ"
+  ],
+  "cps": [
+   7043,
+   7044,
+   7045
+  ]
+ },
+ {
+  "id": 50,
+  "name": "BATAK",
+  "short": "BATK",
+  "first_cp": 7104,
+  "samples": [
+   "ᯀ",
+   "ᯁ",
+   "ᯂ"
+  ],
+  "cps": [
+   7104,
+   7105,
+   7106
+  ]
+ },
+ {
+  "id": 51,
+  "name": "LEPCHA",
+  "short": "LEPC",
+  "first_cp": 7168,
+  "samples": [
+   "ᰀ",
+   "ᰁ",
+   "ᰂ"
+  ],
+  "cps": [
+   7168,
+   7169,
+   7170
+  ]
+ },
+ {
+  "id": 52,
+  "name": "OLCHIKI",
+  "short": "OLCK",
+  "first_cp": 7248,
+  "samples": [
+   "᱐",
+   "᱑",
+   "᱒"
+  ],
+  "cps": [
+   7248,
+   7249,
+   7250
+  ]
+ },
+ {
+  "id": 53,
+  "name": "BRAILLE",
+  "short": "BRAI",
+  "first_cp": 10240,
+  "samples": [
+   "⠀",
+   "⠁",
+   "⠂"
+  ],
+  "cps": [
+   10240,
+   10241,
+   10242
+  ]
+ },
+ {
+  "id": 54,
+  "name": "GLAGOLITIC",
+  "short": "GLAG",
+  "first_cp": 11264,
+  "samples": [
+   "Ⰰ",
+   "Ⰱ",
+   "Ⰲ"
+  ],
+  "cps": [
+   11264,
+   11265,
+   11266
+  ]
+ },
+ {
+  "id": 55,
+  "name": "TIFINAGH",
+  "short": "TFNG",
+  "first_cp": 11568,
+  "samples": [
+   "ⴰ",
+   "ⴱ",
+   "ⴲ"
+  ],
+  "cps": [
+   11568,
+   11569,
+   11570
+  ]
+ },
+ {
+  "id": 56,
+  "name": "HAN",
+  "short": "HANI",
+  "first_cp": 11904,
+  "samples": [
+   "⺀",
+   "⺁",
+   "⺂"
+  ],
+  "cps": [
+   11904,
+   11905,
+   11906
+  ]
+ },
+ {
+  "id": 57,
+  "name": "HIRAGANA",
+  "short": "HIRA",
+  "first_cp": 12353,
+  "samples": [
+   "ぁ",
+   "あ",
+   "ぃ"
+  ],
+  "cps": [
+   12353,
+   12354,
+   12355
+  ]
+ },
+ {
+  "id": 58,
+  "name": "KATAKANA",
+  "short": "KANA",
+  "first_cp": 12449,
+  "samples": [
+   "ァ",
+   "ア",
+   "ィ"
+  ],
+  "cps": [
+   12449,
+   12450,
+   12451
+  ]
+ },
+ {
+  "id": 59,
+  "name": "YI",
+  "short": "YIII",
+  "first_cp": 40960,
+  "samples": [
+   "ꀀ",
+   "ꀁ",
+   "ꀂ"
+  ],
+  "cps": [
+   40960,
+   40961,
+   40962
+  ]
+ },
+ {
+  "id": 61,
+  "name": "VAI",
+  "short": "VAII",
+  "first_cp": 42240,
+  "samples": [
+   "ꔀ",
+   "ꔁ",
+   "ꔂ"
+  ],
+  "cps": [
+   42240,
+   42241,
+   42242
+  ]
+ },
+ {
+  "id": 62,
+  "name": "BAMUM",
+  "short": "BAMU",
+  "first_cp": 42656,
+  "samples": [
+   "ꚠ",
+   "ꚡ",
+   "ꚢ"
+  ],
+  "cps": [
+   42656,
+   42657,
+   42658
+  ]
+ },
+ {
+  "id": 63,
+  "name": "SYLOTINAGRI",
+  "short": "SYLO",
+  "first_cp": 43008,
+  "samples": [
+   "ꠀ",
+   "ꠁ",
+   "ꠃ"
+  ],
+  "cps": [
+   43008,
+   43009,
+   43011
+  ]
+ },
+ {
+  "id": 64,
+  "name": "PHAGSPA",
+  "short": "PHAG",
+  "first_cp": 43072,
+  "samples": [
+   "ꡀ",
+   "ꡁ",
+   "ꡂ"
+  ],
+  "cps": [
+   43072,
+   43073,
+   43074
+  ]
+ },
+ {
+  "id": 65,
+  "name": "SAURASHTRA",
+  "short": "SAUR",
+  "first_cp": 43136,
+  "samples": [
+   "ꢂ",
+   "ꢃ",
+   "ꢄ"
+  ],
+  "cps": [
+   43138,
+   43139,
+   43140
+  ]
+ },
+ {
+  "id": 66,
+  "name": "KAYAHLI",
+  "short": "KALI",
+  "first_cp": 43264,
+  "samples": [
+   "꤀",
+   "꤁",
+   "꤂"
+  ],
+  "cps": [
+   43264,
+   43265,
+   43266
+  ]
+ },
+ {
+  "id": 67,
+  "name": "REJANG",
+  "short": "RJNG",
+  "first_cp": 43312,
+  "samples": [
+   "ꤰ",
+   "ꤱ",
+   "ꤲ"
+  ],
+  "cps": [
+   43312,
+   43313,
+   43314
+  ]
+ },
+ {
+  "id": 68,
+  "name": "JAVANESE",
+  "short": "JAVA",
+  "first_cp": 43392,
+  "samples": [
+   "ꦄ",
+   "ꦅ",
+   "ꦆ"
+  ],
+  "cps": [
+   43396,
+   43397,
+   43398
+  ]
+ },
+ {
+  "id": 70,
+  "name": "TAIVIET",
+  "short": "TAVT",
+  "first_cp": 43648,
+  "samples": [
+   "ꪀ",
+   "ꪁ",
+   "ꪂ"
+  ],
+  "cps": [
+   43648,
+   43649,
+   43650
+  ]
+ },
+ {
+  "id": 71,
+  "name": "MEETEIMAYEK",
+  "short": "MTEI",
+  "first_cp": 43744,
+  "samples": [
+   "ꫠ",
+   "ꫡ",
+   "ꫢ"
+  ],
+  "cps": [
+   43744,
+   43745,
+   43746
+  ]
+ },
+ {
+  "id": 72,
+  "name": "LINEARB",
+  "short": "LINB",
+  "first_cp": 65536,
+  "samples": [
+   "𐀀",
+   "𐀁",
+   "𐀂"
+  ],
+  "cps": [
+   65536,
+   65537,
+   65538
+  ]
+ },
+ {
+  "id": 73,
+  "name": "LYCIAN",
+  "short": "LYCI",
+  "first_cp": 66176,
+  "samples": [
+   "𐊀",
+   "𐊁",
+   "𐊂"
+  ],
+  "cps": [
+   66176,
+   66177,
+   66178
+  ]
+ },
+ {
+  "id": 74,
+  "name": "CARIAN",
+  "short": "CARI",
+  "first_cp": 66208,
+  "samples": [
+   "𐊠",
+   "𐊡",
+   "𐊢"
+  ],
+  "cps": [
+   66208,
+   66209,
+   66210
+  ]
+ },
+ {
+  "id": 75,
+  "name": "OLDITALIC",
+  "short": "ITAL",
+  "first_cp": 66304,
+  "samples": [
+   "𐌀",
+   "𐌁",
+   "𐌂"
+  ],
+  "cps": [
+   66304,
+   66305,
+   66306
+  ]
+ },
+ {
+  "id": 76,
+  "name": "GOTHIC",
+  "short": "GOTH",
+  "first_cp": 66352,
+  "samples": [
+   "𐌰",
+   "𐌱",
+   "𐌲"
+  ],
+  "cps": [
+   66352,
+   66353,
+   66354
+  ]
+ },
+ {
+  "id": 77,
+  "name": "OLDPERMIC",
+  "short": "PERM",
+  "first_cp": 66384,
+  "samples": [
+   "𐍐",
+   "𐍑",
+   "𐍒"
+  ],
+  "cps": [
+   66384,
+   66385,
+   66386
+  ]
+ },
+ {
+  "id": 78,
+  "name": "UGARITIC",
+  "short": "UGAR",
+  "first_cp": 66432,
+  "samples": [
+   "𐎀",
+   "𐎁",
+   "𐎂"
+  ],
+  "cps": [
+   66432,
+   66433,
+   66434
+  ]
+ },
+ {
+  "id": 79,
+  "name": "OLDPERSIAN",
+  "short": "XPEO",
+  "first_cp": 66464,
+  "samples": [
+   "𐎠",
+   "𐎡",
+   "𐎢"
+  ],
+  "cps": [
+   66464,
+   66465,
+   66466
+  ]
+ },
+ {
+  "id": 80,
+  "name": "DESERET",
+  "short": "DSRT",
+  "first_cp": 66560,
+  "samples": [
+   "𐐀",
+   "𐐁",
+   "𐐂"
+  ],
+  "cps": [
+   66560,
+   66561,
+   66562
+  ]
+ },
+ {
+  "id": 81,
+  "name": "SHAVIAN",
+  "short": "SHAW",
+  "first_cp": 66640,
+  "samples": [
+   "𐑐",
+   "𐑑",
+   "𐑒"
+  ],
+  "cps": [
+   66640,
+   66641,
+   66642
+  ]
+ },
+ {
+  "id": 82,
+  "name": "OSMANYA",
+  "short": "OSMA",
+  "first_cp": 66688,
+  "samples": [
+   "𐒀",
+   "𐒁",
+   "𐒂"
+  ],
+  "cps": [
+   66688,
+   66689,
+   66690
+  ]
+ },
+ {
+  "id": 83,
+  "name": "OSAGE",
+  "short": "OSGE",
+  "first_cp": 66736,
+  "samples": [
+   "𐒰",
+   "𐒱",
+   "𐒲"
+  ],
+  "cps": [
+   66736,
+   66737,
+   66738
+  ]
+ },
+ {
+  "id": 84,
+  "name": "ELBASAN",
+  "short": "ELBA",
+  "first_cp": 66816,
+  "samples": [
+   "𐔀",
+   "𐔁",
+   "𐔂"
+  ],
+  "cps": [
+   66816,
+   66817,
+   66818
+  ]
+ },
+ {
+  "id": 85,
+  "name": "CAUCASIANALBANIAN",
+  "short": "AGHB",
+  "first_cp": 66864,
+  "samples": [
+   "𐔰",
+   "𐔱",
+   "𐔲"
+  ],
+  "cps": [
+   66864,
+   66865,
+   66866
+  ]
+ },
+ {
+  "id": 86,
+  "name": "VITHKUQI",
+  "short": "VITH",
+  "first_cp": 66928,
+  "samples": [
+   "𐕰",
+   "𐕱",
+   "𐕲"
+  ],
+  "cps": [
+   66928,
+   66929,
+   66930
+  ]
+ },
+ {
+  "id": 87,
+  "name": "TODHRI",
+  "short": "TODR",
+  "first_cp": 67008,
+  "samples": [
+   "𐗀",
+   "𐗁",
+   "𐗂"
+  ],
+  "cps": [
+   67008,
+   67009,
+   67010
+  ]
+ },
+ {
+  "id": 88,
+  "name": "LINEARA",
+  "short": "LINA",
+  "first_cp": 67072,
+  "samples": [
+   "𐘀",
+   "𐘁",
+   "𐘂"
+  ],
+  "cps": [
+   67072,
+   67073,
+   67074
+  ]
+ },
+ {
+  "id": 89,
+  "name": "CYPRIOT",
+  "short": "CPRT",
+  "first_cp": 67584,
+  "samples": [
+   "𐠀",
+   "𐠁",
+   "𐠂"
+  ],
+  "cps": [
+   67584,
+   67585,
+   67586
+  ]
+ },
+ {
+  "id": 90,
+  "name": "IMPERIALARAMAIC",
+  "short": "ARMI",
+  "first_cp": 67648,
+  "samples": [
+   "𐡀",
+   "𐡁",
+   "𐡂"
+  ],
+  "cps": [
+   67648,
+   67649,
+   67650
+  ]
+ },
+ {
+  "id": 91,
+  "name": "PALMYRENE",
+  "short": "PALM",
+  "first_cp": 67680,
+  "samples": [
+   "𐡠",
+   "𐡡",
+   "𐡢"
+  ],
+  "cps": [
+   67680,
+   67681,
+   67682
+  ]
+ },
+ {
+  "id": 92,
+  "name": "NABATAEAN",
+  "short": "NBAT",
+  "first_cp": 67712,
+  "samples": [
+   "𐢀",
+   "𐢁",
+   "𐢂"
+  ],
+  "cps": [
+   67712,
+   67713,
+   67714
+  ]
+ },
+ {
+  "id": 93,
+  "name": "HATRAN",
+  "short": "HATR",
+  "first_cp": 67808,
+  "samples": [
+   "𐣠",
+   "𐣡",
+   "𐣢"
+  ],
+  "cps": [
+   67808,
+   67809,
+   67810
+  ]
+ },
+ {
+  "id": 94,
+  "name": "PHOENICIAN",
+  "short": "PHNX",
+  "first_cp": 67840,
+  "samples": [
+   "𐤀",
+   "𐤁",
+   "𐤂"
+  ],
+  "cps": [
+   67840,
+   67841,
+   67842
+  ]
+ },
+ {
+  "id": 95,
+  "name": "LYDIAN",
+  "short": "LYDI",
+  "first_cp": 67872,
+  "samples": [
+   "𐤠",
+   "𐤡",
+   "𐤢"
+  ],
+  "cps": [
+   67872,
+   67873,
+   67874
+  ]
+ },
+ {
+  "id": 96,
+  "name": "SIDETIC",
+  "short": "SIDT",
+  "first_cp": 67904,
+  "samples": [
+   "𐥀",
+   "𐥁",
+   "𐥂"
+  ],
+  "cps": [
+   67904,
+   67905,
+   67906
+  ]
+ },
+ {
+  "id": 97,
+  "name": "MEROITICHIEROGLYPHS",
+  "short": "MERO",
+  "first_cp": 67968,
+  "samples": [
+   "𐦀",
+   "𐦁",
+   "𐦂"
+  ],
+  "cps": [
+   67968,
+   67969,
+   67970
+  ]
+ },
+ {
+  "id": 98,
+  "name": "MEROITICCURSIVE",
+  "short": "MERC",
+  "first_cp": 68000,
+  "samples": [
+   "𐦠",
+   "𐦡",
+   "𐦢"
+  ],
+  "cps": [
+   68000,
+   68001,
+   68002
+  ]
+ },
+ {
+  "id": 99,
+  "name": "KHAROSHTHI",
+  "short": "KHAR",
+  "first_cp": 68096,
+  "samples": [
+   "𐨀",
+   "𐨐",
+   "𐨑"
+  ],
+  "cps": [
+   68096,
+   68112,
+   68113
+  ]
+ },
+ {
+  "id": 100,
+  "name": "OLDSOUTHARABIAN",
+  "short": "SARB",
+  "first_cp": 68192,
+  "samples": [
+   "𐩠",
+   "𐩡",
+   "𐩢"
+  ],
+  "cps": [
+   68192,
+   68193,
+   68194
+  ]
+ },
+ {
+  "id": 101,
+  "name": "OLDNORTHARABIAN",
+  "short": "NARB",
+  "first_cp": 68224,
+  "samples": [
+   "𐪀",
+   "𐪁",
+   "𐪂"
+  ],
+  "cps": [
+   68224,
+   68225,
+   68226
+  ]
+ },
+ {
+  "id": 102,
+  "name": "MANICHAEAN",
+  "short": "MANI",
+  "first_cp": 68288,
+  "samples": [
+   "𐫀",
+   "𐫁",
+   "𐫂"
+  ],
+  "cps": [
+   68288,
+   68289,
+   68290
+  ]
+ },
+ {
+  "id": 103,
+  "name": "AVESTAN",
+  "short": "AVST",
+  "first_cp": 68352,
+  "samples": [
+   "𐬀",
+   "𐬁",
+   "𐬂"
+  ],
+  "cps": [
+   68352,
+   68353,
+   68354
+  ]
+ },
+ {
+  "id": 104,
+  "name": "INSCRIPTIONALPARTHIAN",
+  "short": "PRTI",
+  "first_cp": 68416,
+  "samples": [
+   "𐭀",
+   "𐭁",
+   "𐭂"
+  ],
+  "cps": [
+   68416,
+   68417,
+   68418
+  ]
+ },
+ {
+  "id": 105,
+  "name": "INSCRIPTIONALPAHLAVI",
+  "short": "PHLI",
+  "first_cp": 68448,
+  "samples": [
+   "𐭠",
+   "𐭡",
+   "𐭢"
+  ],
+  "cps": [
+   68448,
+   68449,
+   68450
+  ]
+ },
+ {
+  "id": 106,
+  "name": "PSALTERPAHLAVI",
+  "short": "PHLP",
+  "first_cp": 68480,
+  "samples": [
+   "𐮀",
+   "𐮁",
+   "𐮂"
+  ],
+  "cps": [
+   68480,
+   68481,
+   68482
+  ]
+ },
+ {
+  "id": 107,
+  "name": "OLDTURKIC",
+  "short": "ORKH",
+  "first_cp": 68608,
+  "samples": [
+   "𐰀",
+   "𐰁",
+   "𐰂"
+  ],
+  "cps": [
+   68608,
+   68609,
+   68610
+  ]
+ },
+ {
+  "id": 108,
+  "name": "OLDHUNGARIAN",
+  "short": "HUNG",
+  "first_cp": 68736,
+  "samples": [
+   "𐲀",
+   "𐲁",
+   "𐲂"
+  ],
+  "cps": [
+   68736,
+   68737,
+   68738
+  ]
+ },
+ {
+  "id": 109,
+  "name": "HANIFIROHINGYA",
+  "short": "ROHG",
+  "first_cp": 68864,
+  "samples": [
+   "𐴀",
+   "𐴁",
+   "𐴂"
+  ],
+  "cps": [
+   68864,
+   68865,
+   68866
+  ]
+ },
+ {
+  "id": 110,
+  "name": "GARAY",
+  "short": "GARA",
+  "first_cp": 68928,
+  "samples": [
+   "𐵀",
+   "𐵁",
+   "𐵂"
+  ],
+  "cps": [
+   68928,
+   68929,
+   68930
+  ]
+ },
+ {
+  "id": 111,
+  "name": "YEZIDI",
+  "short": "YEZI",
+  "first_cp": 69248,
+  "samples": [
+   "𐺀",
+   "𐺁",
+   "𐺂"
+  ],
+  "cps": [
+   69248,
+   69249,
+   69250
+  ]
+ },
+ {
+  "id": 112,
+  "name": "OLDSOGDIAN",
+  "short": "SOGO",
+  "first_cp": 69376,
+  "samples": [
+   "𐼀",
+   "𐼁",
+   "𐼂"
+  ],
+  "cps": [
+   69376,
+   69377,
+   69378
+  ]
+ },
+ {
+  "id": 113,
+  "name": "SOGDIAN",
+  "short": "SOGD",
+  "first_cp": 69424,
+  "samples": [
+   "𐼰",
+   "𐼱",
+   "𐼲"
+  ],
+  "cps": [
+   69424,
+   69425,
+   69426
+  ]
+ },
+ {
+  "id": 114,
+  "name": "OLDUYGHUR",
+  "short": "OUGR",
+  "first_cp": 69488,
+  "samples": [
+   "𐽰",
+   "𐽱",
+   "𐽲"
+  ],
+  "cps": [
+   69488,
+   69489,
+   69490
+  ]
+ },
+ {
+  "id": 115,
+  "name": "CHORASMIAN",
+  "short": "CHRS",
+  "first_cp": 69552,
+  "samples": [
+   "𐾰",
+   "𐾱",
+   "𐾲"
+  ],
+  "cps": [
+   69552,
+   69553,
+   69554
+  ]
+ },
+ {
+  "id": 116,
+  "name": "ELYMAIC",
+  "short": "ELYM",
+  "first_cp": 69600,
+  "samples": [
+   "𐿠",
+   "𐿡",
+   "𐿢"
+  ],
+  "cps": [
+   69600,
+   69601,
+   69602
+  ]
+ },
+ {
+  "id": 117,
+  "name": "BRAHMI",
+  "short": "BRAH",
+  "first_cp": 69632,
+  "samples": [
+   "𑀃",
+   "𑀄",
+   "𑀅"
+  ],
+  "cps": [
+   69635,
+   69636,
+   69637
+  ]
+ },
+ {
+  "id": 118,
+  "name": "KAITHI",
+  "short": "KTHI",
+  "first_cp": 69760,
+  "samples": [
+   "𑂃",
+   "𑂄",
+   "𑂅"
+  ],
+  "cps": [
+   69763,
+   69764,
+   69765
+  ]
+ },
+ {
+  "id": 119,
+  "name": "SORASOMPENG",
+  "short": "SORA",
+  "first_cp": 69840,
+  "samples": [
+   "𑃐",
+   "𑃑",
+   "𑃒"
+  ],
+  "cps": [
+   69840,
+   69841,
+   69842
+  ]
+ },
+ {
+  "id": 120,
+  "name": "CHAKMA",
+  "short": "CAKM",
+  "first_cp": 69888,
+  "samples": [
+   "𑄃",
+   "𑄄",
+   "𑄅"
+  ],
+  "cps": [
+   69891,
+   69892,
+   69893
+  ]
+ },
+ {
+  "id": 121,
+  "name": "MAHAJANI",
+  "short": "MAHJ",
+  "first_cp": 69968,
+  "samples": [
+   "𑅐",
+   "𑅑",
+   "𑅒"
+  ],
+  "cps": [
+   69968,
+   69969,
+   69970
+  ]
+ },
+ {
+  "id": 122,
+  "name": "SHARADA",
+  "short": "SHRD",
+  "first_cp": 70016,
+  "samples": [
+   "𑆃",
+   "𑆄",
+   "𑆅"
+  ],
+  "cps": [
+   70019,
+   70020,
+   70021
+  ]
+ },
+ {
+  "id": 123,
+  "name": "KHOJKI",
+  "short": "KHOJ",
+  "first_cp": 70144,
+  "samples": [
+   "𑈀",
+   "𑈁",
+   "𑈂"
+  ],
+  "cps": [
+   70144,
+   70145,
+   70146
+  ]
+ },
+ {
+  "id": 124,
+  "name": "MULTANI",
+  "short": "MULT",
+  "first_cp": 70272,
+  "samples": [
+   "𑊀",
+   "𑊁",
+   "𑊂"
+  ],
+  "cps": [
+   70272,
+   70273,
+   70274
+  ]
+ },
+ {
+  "id": 125,
+  "name": "KHUDAWADI",
+  "short": "SIND",
+  "first_cp": 70320,
+  "samples": [
+   "𑊰",
+   "𑊱",
+   "𑊲"
+  ],
+  "cps": [
+   70320,
+   70321,
+   70322
+  ]
+ },
+ {
+  "id": 126,
+  "name": "GRANTHA",
+  "short": "GRAN",
+  "first_cp": 70400,
+  "samples": [
+   "𑌅",
+   "𑌆",
+   "𑌇"
+  ],
+  "cps": [
+   70405,
+   70406,
+   70407
+  ]
+ },
+ {
+  "id": 127,
+  "name": "TULUTIGALARI",
+  "short": "TUTG",
+  "first_cp": 70528,
+  "samples": [
+   "𑎀",
+   "𑎁",
+   "𑎂"
+  ],
+  "cps": [
+   70528,
+   70529,
+   70530
+  ]
+ },
+ {
+  "id": 129,
+  "name": "TIRHUTA",
+  "short": "TIRH",
+  "first_cp": 70784,
+  "samples": [
+   "𑒀",
+   "𑒁",
+   "𑒂"
+  ],
+  "cps": [
+   70784,
+   70785,
+   70786
+  ]
+ },
+ {
+  "id": 130,
+  "name": "SIDDHAM",
+  "short": "SIDD",
+  "first_cp": 71040,
+  "samples": [
+   "𑖀",
+   "𑖁",
+   "𑖂"
+  ],
+  "cps": [
+   71040,
+   71041,
+   71042
+  ]
+ },
+ {
+  "id": 132,
+  "name": "TAKRI",
+  "short": "TAKR",
+  "first_cp": 71296,
+  "samples": [
+   "𑚀",
+   "𑚁",
+   "𑚂"
+  ],
+  "cps": [
+   71296,
+   71297,
+   71298
+  ]
+ },
+ {
+  "id": 134,
+  "name": "DOGRA",
+  "short": "DOGR",
+  "first_cp": 71680,
+  "samples": [
+   "𑠀",
+   "𑠁",
+   "𑠂"
+  ],
+  "cps": [
+   71680,
+   71681,
+   71682
+  ]
+ },
+ {
+  "id": 135,
+  "name": "WARANGCITI",
+  "short": "WARA",
+  "first_cp": 71840,
+  "samples": [
+   "𑢠",
+   "𑢡",
+   "𑢢"
+  ],
+  "cps": [
+   71840,
+   71841,
+   71842
+  ]
+ },
+ {
+  "id": 136,
+  "name": "DIVESAKURU",
+  "short": "DIAK",
+  "first_cp": 71936,
+  "samples": [
+   "𑤀",
+   "𑤁",
+   "𑤂"
+  ],
+  "cps": [
+   71936,
+   71937,
+   71938
+  ]
+ },
+ {
+  "id": 137,
+  "name": "NANDINAGARI",
+  "short": "NAND",
+  "first_cp": 72096,
+  "samples": [
+   "𑦠",
+   "𑦡",
+   "𑦢"
+  ],
+  "cps": [
+   72096,
+   72097,
+   72098
+  ]
+ },
+ {
+  "id": 138,
+  "name": "ZANABAZARSQUARE",
+  "short": "ZANB",
+  "first_cp": 72192,
+  "samples": [
+   "𑨀",
+   "𑨋",
+   "𑨌"
+  ],
+  "cps": [
+   72192,
+   72203,
+   72204
+  ]
+ },
+ {
+  "id": 139,
+  "name": "SOYOMBO",
+  "short": "SOYO",
+  "first_cp": 72272,
+  "samples": [
+   "𑩐",
+   "𑩜",
+   "𑩝"
+  ],
+  "cps": [
+   72272,
+   72284,
+   72285
+  ]
+ },
+ {
+  "id": 140,
+  "name": "PAUCINHAU",
+  "short": "PAUC",
+  "first_cp": 72384,
+  "samples": [
+   "𑫀",
+   "𑫁",
+   "𑫂"
+  ],
+  "cps": [
+   72384,
+   72385,
+   72386
+  ]
+ },
+ {
+  "id": 141,
+  "name": "SUNUWAR",
+  "short": "SUNU",
+  "first_cp": 72640,
+  "samples": [
+   "𑯀",
+   "𑯁",
+   "𑯂"
+  ],
+  "cps": [
+   72640,
+   72641,
+   72642
+  ]
+ },
+ {
+  "id": 142,
+  "name": "BHAIKSUKI",
+  "short": "BHKS",
+  "first_cp": 72704,
+  "samples": [
+   "𑰀",
+   "𑰁",
+   "𑰂"
+  ],
+  "cps": [
+   72704,
+   72705,
+   72706
+  ]
+ },
+ {
+  "id": 143,
+  "name": "MARCHEN",
+  "short": "MARC",
+  "first_cp": 72816,
+  "samples": [
+   "𑱰",
+   "𑱱",
+   "𑱲"
+  ],
+  "cps": [
+   72816,
+   72817,
+   72818
+  ]
+ },
+ {
+  "id": 144,
+  "name": "MASARAMGONDI",
+  "short": "GONM",
+  "first_cp": 72960,
+  "samples": [
+   "𑴀",
+   "𑴁",
+   "𑴂"
+  ],
+  "cps": [
+   72960,
+   72961,
+   72962
+  ]
+ },
+ {
+  "id": 145,
+  "name": "GUNJALAGONDI",
+  "short": "GONG",
+  "first_cp": 73056,
+  "samples": [
+   "𑵠",
+   "𑵡",
+   "𑵢"
+  ],
+  "cps": [
+   73056,
+   73057,
+   73058
+  ]
+ },
+ {
+  "id": 146,
+  "name": "TOLONGSIKI",
+  "short": "TOLS",
+  "first_cp": 73136,
+  "samples": [
+   "𑶰",
+   "𑶱",
+   "𑶲"
+  ],
+  "cps": [
+   73136,
+   73137,
+   73138
+  ]
+ },
+ {
+  "id": 147,
+  "name": "MAKASAR",
+  "short": "MAKA",
+  "first_cp": 73440,
+  "samples": [
+   "𑻠",
+   "𑻡",
+   "𑻢"
+  ],
+  "cps": [
+   73440,
+   73441,
+   73442
+  ]
+ },
+ {
+  "id": 149,
+  "name": "CUNEIFORM",
+  "short": "XSUX",
+  "first_cp": 73728,
+  "samples": [
+   "𒀀",
+   "𒀁",
+   "𒀂"
+  ],
+  "cps": [
+   73728,
+   73729,
+   73730
+  ]
+ },
+ {
+  "id": 150,
+  "name": "PROTOCUNEIFORM",
+  "short": "PCUN",
+  "first_cp": 75176,
+  "samples": [
+   "𒖨",
+   "𒖩",
+   "𒖪"
+  ],
+  "cps": [
+   75176,
+   75177,
+   75178
+  ]
+ },
+ {
+  "id": 151,
+  "name": "CYPROMINOAN",
+  "short": "CPMN",
+  "first_cp": 77712,
+  "samples": [
+   "𒾐",
+   "𒾑",
+   "𒾒"
+  ],
+  "cps": [
+   77712,
+   77713,
+   77714
+  ]
+ },
+ {
+  "id": 152,
+  "name": "EGYPTIANHIEROGLYPHS",
+  "short": "EGYP",
+  "first_cp": 77824,
+  "samples": [
+   "𓀀",
+   "𓀁",
+   "𓀂"
+  ],
+  "cps": [
+   77824,
+   77825,
+   77826
+  ]
+ },
+ {
+  "id": 153,
+  "name": "ANATOLIANHIEROGLYPHS",
+  "short": "HLUW",
+  "first_cp": 82944,
+  "samples": [
+   "𔐀",
+   "𔐁",
+   "𔐂"
+  ],
+  "cps": [
+   82944,
+   82945,
+   82946
+  ]
+ },
+ {
+  "id": 154,
+  "name": "GURUNGKHEMA",
+  "short": "GUKH",
+  "first_cp": 90368,
+  "samples": [
+   "𖄀",
+   "𖄁",
+   "𖄂"
+  ],
+  "cps": [
+   90368,
+   90369,
+   90370
+  ]
+ },
+ {
+  "id": 155,
+  "name": "MRO",
+  "short": "MROO",
+  "first_cp": 92736,
+  "samples": [
+   "𖩀",
+   "𖩁",
+   "𖩂"
+  ],
+  "cps": [
+   92736,
+   92737,
+   92738
+  ]
+ },
+ {
+  "id": 156,
+  "name": "TANGSA",
+  "short": "TNSA",
+  "first_cp": 92784,
+  "samples": [
+   "𖩰",
+   "𖩱",
+   "𖩲"
+  ],
+  "cps": [
+   92784,
+   92785,
+   92786
+  ]
+ },
+ {
+  "id": 157,
+  "name": "BASSAVAH",
+  "short": "BASS",
+  "first_cp": 92880,
+  "samples": [
+   "𖫐",
+   "𖫑",
+   "𖫒"
+  ],
+  "cps": [
+   92880,
+   92881,
+   92882
+  ]
+ },
+ {
+  "id": 158,
+  "name": "PAHAWHHMONG",
+  "short": "HMNG",
+  "first_cp": 92928,
+  "samples": [
+   "𖬀",
+   "𖬁",
+   "𖬂"
+  ],
+  "cps": [
+   92928,
+   92929,
+   92930
+  ]
+ },
+ {
+  "id": 159,
+  "name": "KIRATRAI",
+  "short": "KRAI",
+  "first_cp": 93504,
+  "samples": [
+   "𖵀",
+   "𖵁",
+   "𖵂"
+  ],
+  "cps": [
+   93504,
+   93505,
+   93506
+  ]
+ },
+ {
+  "id": 160,
+  "name": "MEDEFAIDRIN",
+  "short": "MEDF",
+  "first_cp": 93760,
+  "samples": [
+   "𖹀",
+   "𖹁",
+   "𖹂"
+  ],
+  "cps": [
+   93760,
+   93761,
+   93762
+  ]
+ },
+ {
+  "id": 161,
+  "name": "BERIAERFE",
+  "short": "BERF",
+  "first_cp": 93856,
+  "samples": [
+   "𖺠",
+   "𖺡",
+   "𖺢"
+  ],
+  "cps": [
+   93856,
+   93857,
+   93858
+  ]
+ },
+ {
+  "id": 163,
+  "name": "TANGUT",
+  "short": "TANG",
+  "first_cp": 94176,
+  "samples": [
+   "𖿠",
+   "𗀀",
+   "𗀁"
+  ],
+  "cps": [
+   94176,
+   94208,
+   94209
+  ]
+ },
+ {
+  "id": 164,
+  "name": "NUSHU",
+  "short": "NSHU",
+  "first_cp": 94177,
+  "samples": [
+   "𖿡",
+   "𛅰",
+   "𛅱"
+  ],
+  "cps": [
+   94177,
+   110960,
+   110961
+  ]
+ },
+ {
+  "id": 165,
+  "name": "KHITANSMALLSCRIPT",
+  "short": "KITS",
+  "first_cp": 94180,
+  "samples": [
+   "𘬀",
+   "𘬁",
+   "𘬂"
+  ],
+  "cps": [
+   101120,
+   101121,
+   101122
+  ]
+ },
+ {
+  "id": 166,
+  "name": "JURCHEN",
+  "short": "JURC",
+  "first_cp": 101888,
+  "samples": [
+   "𘸀",
+   "𘸁",
+   "𘸂"
+  ],
+  "cps": [
+   101888,
+   101889,
+   101890
+  ]
+ },
+ {
+  "id": 167,
+  "name": "DUPLOYAN",
+  "short": "DUPL",
+  "first_cp": 113664,
+  "samples": [
+   "𛰀",
+   "𛰁",
+   "𛰂"
+  ],
+  "cps": [
+   113664,
+   113665,
+   113666
+  ]
+ },
+ {
+  "id": 168,
+  "name": "SIGNWRITING",
+  "short": "SGNW",
+  "first_cp": 120832,
+  "samples": [
+   "𝠀",
+   "𝠁",
+   "𝠂"
+  ],
+  "cps": [
+   120832,
+   120833,
+   120834
+  ]
+ },
+ {
+  "id": 169,
+  "name": "NYIAKENGPUACHUEHMONG",
+  "short": "HMNP",
+  "first_cp": 123136,
+  "samples": [
+   "𞄀",
+   "𞄁",
+   "𞄂"
+  ],
+  "cps": [
+   123136,
+   123137,
+   123138
+  ]
+ },
+ {
+  "id": 171,
+  "name": "WANCHO",
+  "short": "WCHO",
+  "first_cp": 123584,
+  "samples": [
+   "𞋀",
+   "𞋁",
+   "𞋂"
+  ],
+  "cps": [
+   123584,
+   123585,
+   123586
+  ]
+ },
+ {
+  "id": 172,
+  "name": "NAGMUNDARI",
+  "short": "NAGM",
+  "first_cp": 124112,
+  "samples": [
+   "𞓐",
+   "𞓑",
+   "𞓒"
+  ],
+  "cps": [
+   124112,
+   124113,
+   124114
+  ]
+ },
+ {
+  "id": 173,
+  "name": "OLONAL",
+  "short": "ONAO",
+  "first_cp": 124368,
+  "samples": [
+   "𞗐",
+   "𞗑",
+   "𞗒"
+  ],
+  "cps": [
+   124368,
+   124369,
+   124370
+  ]
+ },
+ {
+  "id": 174,
+  "name": "TAIYO",
+  "short": "TAYO",
+  "first_cp": 124608,
+  "samples": [
+   "𞛀",
+   "𞛁",
+   "𞛂"
+  ],
+  "cps": [
+   124608,
+   124609,
+   124610
+  ]
+ },
+ {
+  "id": 175,
+  "name": "MENDEKIKAKUI",
+  "short": "MEND",
+  "first_cp": 124928,
+  "samples": [
+   "𞠀",
+   "𞠁",
+   "𞠂"
+  ],
+  "cps": [
+   124928,
+   124929,
+   124930
+  ]
+ },
+ {
+  "id": 176,
+  "name": "ADLAM",
+  "short": "ADLM",
+  "first_cp": 125184,
+  "samples": [
+   "𞤀",
+   "𞤁",
+   "𞤂"
+  ],
+  "cps": [
+   125184,
+   125185,
+   125186
+  ]
+ }
+]

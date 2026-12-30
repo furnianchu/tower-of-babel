@@ -1,0 +1,377 @@
+[
+ {
+  "ext": "py",
+  "name": "Python",
+  "tpl": "# {meta}\nprint(\"{text}\")\n# {pad}\n"
+ },
+ {
+  "ext": "js",
+  "name": "JavaScript",
+  "tpl": "// {meta}\nconsole.log(\"{text}\");\n// {pad}\n"
+ },
+ {
+  "ext": "mjs",
+  "name": "JavaScript",
+  "tpl": "// {meta}\nexport const hello = \"{text}\";\n// {pad}\n"
+ },
+ {
+  "ext": "ts",
+  "name": "TypeScript",
+  "tpl": "// {meta}\nconst hello: string = \"{text}\";\n// {pad}\n"
+ },
+ {
+  "ext": "tsx",
+  "name": "TSX",
+  "tpl": "// {meta}\nexport default () => <p>{text}</p>;\n// {pad}\n"
+ },
+ {
+  "ext": "c",
+  "name": "C",
+  "tpl": "// {meta}\n#include <stdio.h>\nint main(){puts(\"{text}\");return 0;}\n// {pad}\n"
+ },
+ {
+  "ext": "h",
+  "name": "C",
+  "tpl": "// {meta}\n#define HELLO \"{text}\"\n// {pad}\n"
+ },
+ {
+  "ext": "cpp",
+  "name": "C++",
+  "tpl": "// {meta}\n#include <iostream>\nint main(){std::cout<<\"{text}\";}\n// {pad}\n"
+ },
+ {
+  "ext": "cc",
+  "name": "C++",
+  "tpl": "// {meta}\nauto s = R\"({text})\";\n// {pad}\n"
+ },
+ {
+  "ext": "rs",
+  "name": "Rust",
+  "tpl": "// {meta}\nfn main(){println!(\"{text}\");}\n// {pad}\n"
+ },
+ {
+  "ext": "go",
+  "name": "Go",
+  "tpl": "// {meta}\npackage main\nimport \"fmt\"\nfunc main(){fmt.Println(\"{text}\")}\n// {pad}\n"
+ },
+ {
+  "ext": "java",
+  "name": "Java",
+  "tpl": "// {meta}\nclass Hello{public static void main(String[] a){System.out.println(\"{text}\");}}\n// {pad}\n"
+ },
+ {
+  "ext": "kt",
+  "name": "Kotlin",
+  "tpl": "// {meta}\nfun main(){println(\"{text}\")}\n// {pad}\n"
+ },
+ {
+  "ext": "scala",
+  "name": "Scala",
+  "tpl": "// {meta}\nobject Hello extends App { println(\"{text}\") }\n// {pad}\n"
+ },
+ {
+  "ext": "groovy",
+  "name": "Groovy",
+  "tpl": "// {meta}\nprintln \"{text}\"\n// {pad}\n"
+ },
+ {
+  "ext": "rb",
+  "name": "Ruby",
+  "tpl": "# {meta}\nputs \"{text}\"\n# {pad}\n"
+ },
+ {
+  "ext": "php",
+  "name": "PHP",
+  "tpl": "// {meta}\n<?php echo \"{text}\";\n// {pad}\n"
+ },
+ {
+  "ext": "cs",
+  "name": "C#",
+  "tpl": "// {meta}\nclass H{static void Main(){System.Console.WriteLine(\"{text}\");}}\n// {pad}\n"
+ },
+ {
+  "ext": "swift",
+  "name": "Swift",
+  "tpl": "// {meta}\nprint(\"{text}\")\n// {pad}\n"
+ },
+ {
+  "ext": "dart",
+  "name": "Dart",
+  "tpl": "// {meta}\nvoid main(){print(\"{text}\");}\n// {pad}\n"
+ },
+ {
+  "ext": "sh",
+  "name": "Shell",
+  "tpl": "# {meta}\necho \"{text}\"\n# {pad}\n"
+ },
+ {
+  "ext": "bash",
+  "name": "Shell",
+  "tpl": "# {meta}\nprintf \"%s\\n\" \"{text}\"\n# {pad}\n"
+ },
+ {
+  "ext": "zsh",
+  "name": "Shell",
+  "tpl": "# {meta}\nprint -r -- \"{text}\"\n# {pad}\n"
+ },
+ {
+  "ext": "fish",
+  "name": "Fish",
+  "tpl": "# {meta}\necho \"{text}\"\n# {pad}\n"
+ },
+ {
+  "ext": "ps1",
+  "name": "PowerShell",
+  "tpl": "# {meta}\nWrite-Output \"{text}\"\n# {pad}\n"
+ },
+ {
+  "ext": "bat",
+  "name": "Batchfile",
+  "tpl": "REM {meta}\n@echo {text}\nREM {pad}\n"
+ },
+ {
+  "ext": "pl",
+  "name": "Perl",
+  "tpl": "# {meta}\nprint \"{text}\\n\";\n# {pad}\n"
+ },
+ {
+  "ext": "lua",
+  "name": "Lua",
+  "tpl": "-- {meta}\nprint(\"{text}\")\n-- {pad}\n"
+ },
+ {
+  "ext": "r",
+  "name": "R",
+  "tpl": "# {meta}\ncat(\"{text}\\n\")\n# {pad}\n"
+ },
+ {
+  "ext": "jl",
+  "name": "Julia",
+  "tpl": "# {meta}\nprintln(\"{text}\")\n# {pad}\n"
+ },
+ {
+  "ext": "ex",
+  "name": "Elixir",
+  "tpl": "# {meta}\nIO.puts(\"{text}\")\n# {pad}\n"
+ },
+ {
+  "ext": "erl",
+  "name": "Erlang",
+  "tpl": "% {meta}\nio:fwrite(\"{text}~n\").\n% {pad}\n"
+ },
+ {
+  "ext": "hs",
+  "name": "Haskell",
+  "tpl": "-- {meta}\nmain = putStrLn \"{text}\"\n-- {pad}\n"
+ },
+ {
+  "ext": "ml",
+  "name": "OCaml",
+  "tpl": "(* {meta} *)\nlet () = print_endline \"{text}\"\n(* {pad} *)\n"
+ },
+ {
+  "ext": "fs",
+  "name": "F#",
+  "tpl": "// {meta}\nprintfn \"%s\" \"{text}\"\n// {pad}\n"
+ },
+ {
+  "ext": "clj",
+  "name": "Clojure",
+  "tpl": ";; {meta}\n(println \"{text}\")\n;; {pad}\n"
+ },
+ {
+  "ext": "scm",
+  "name": "Scheme",
+  "tpl": ";; {meta}\n(display \"{text}\")\n;; {pad}\n"
+ },
+ {
+  "ext": "lisp",
+  "name": "Common Lisp",
+  "tpl": ";; {meta}\n(format t \"~a\" \"{text}\")\n;; {pad}\n"
+ },
+ {
+  "ext": "el",
+  "name": "Emacs Lisp",
+  "tpl": ";; {meta}\n(message \"{text}\")\n;; {pad}\n"
+ },
+ {
+  "ext": "rkt",
+  "name": "Racket",
+  "tpl": ";; {meta}\n(displayln \"{text}\")\n;; {pad}\n"
+ },
+ {
+  "ext": "vb",
+  "name": "Visual Basic .NET",
+  "tpl": "' {meta}\nModule H\nSub Main()\nConsole.WriteLine(\"{text}\")\nEnd Sub\nEnd Module\n' {pad}\n"
+ },
+ {
+  "ext": "pas",
+  "name": "Pascal",
+  "tpl": "// {meta}\nbegin writeln('{text}'); end.\n// {pad}\n"
+ },
+ {
+  "ext": "f90",
+  "name": "Fortran",
+  "tpl": "! {meta}\nprogram hello\nprint *, \"{text}\"\nend program\n! {pad}\n"
+ },
+ {
+  "ext": "cob",
+  "name": "COBOL",
+  "tpl": "      *> {meta}\n      DISPLAY \"{text}\".\n      *> {pad}\n"
+ },
+ {
+  "ext": "ada",
+  "name": "Ada",
+  "tpl": "-- {meta}\nwith Ada.Text_IO; use Ada.Text_IO;\nprocedure H is begin Put_Line(\"{text}\"); end H;\n-- {pad}\n"
+ },
+ {
+  "ext": "asm",
+  "name": "Assembly",
+  "tpl": "; {meta}\n; db \"{text}\"\n; {pad}\n"
+ },
+ {
+  "ext": "nim",
+  "name": "Nim",
+  "tpl": "# {meta}\necho \"{text}\"\n# {pad}\n"
+ },
+ {
+  "ext": "zig",
+  "name": "Zig",
+  "tpl": "// {meta}\nconst std = @import(\"std\");\npub fn main() void { std.debug.print(\"{text}\", .{}); }\n// {pad}\n"
+ },
+ {
+  "ext": "cr",
+  "name": "Crystal",
+  "tpl": "# {meta}\nputs \"{text}\"\n# {pad}\n"
+ },
+ {
+  "ext": "d",
+  "name": "D",
+  "tpl": "// {meta}\nimport std.stdio;\nvoid main(){writeln(\"{text}\");}\n// {pad}\n"
+ },
+ {
+  "ext": "mm",
+  "name": "Objective-C++",
+  "tpl": "// {meta}\n#import <Foundation/Foundation.h>\nint main(){NSLog(@\"{text}\");return 0;}\n// {pad}\n"
+ },
+ {
+  "ext": "sql",
+  "name": "SQL",
+  "tpl": "-- {meta}\nSELECT '{text}' AS hello;\n-- {pad}\n"
+ },
+ {
+  "ext": "html",
+  "name": "HTML",
+  "tpl": "<!-- {meta} -->\n<p>{text}</p>\n<!-- {pad} -->\n"
+ },
+ {
+  "ext": "css",
+  "name": "CSS",
+  "tpl": "/* {meta} */\n/* {text} */\n/* {pad} */\n"
+ },
+ {
+  "ext": "scss",
+  "name": "SCSS",
+  "tpl": "// {meta}\n$h: \"{text}\";\n// {pad}\n"
+ },
+ {
+  "ext": "less",
+  "name": "Less",
+  "tpl": "// {meta}\n@h: ~\"{text}\";\n// {pad}\n"
+ },
+ {
+  "ext": "xml",
+  "name": "XML",
+  "tpl": "<!-- {meta} -->\n<hello>{text}</hello>\n<!-- {pad} -->\n"
+ },
+ {
+  "ext": "json",
+  "name": "JSON",
+  "tpl": "{\n  \"hello\": \"{text}\",\n  \"_\": \"{pad}\"\n}\n"
+ },
+ {
+  "ext": "yaml",
+  "name": "YAML",
+  "tpl": "# {meta}\nhello: \"{text}\"\n# {pad}\n"
+ },
+ {
+  "ext": "yml",
+  "name": "YAML",
+  "tpl": "# {meta}\nhello: \"{text}\"\n# {pad}\n"
+ },
+ {
+  "ext": "toml",
+  "name": "TOML",
+  "tpl": "# {meta}\nhello = \"{text}\"\n# {pad}\n"
+ },
+ {
+  "ext": "ini",
+  "name": "INI",
+  "tpl": "; {meta}\nhello = {text}\n; {pad}\n"
+ },
+ {
+  "ext": "md",
+  "name": "Markdown",
+  "tpl": "<!-- {meta} -->\n# {text}\n<!-- {pad} -->\n"
+ },
+ {
+  "ext": "tex",
+  "name": "TeX",
+  "tpl": "% {meta}\n\\documentclass{article}\n\\begin{document}{text}\\end{document}\n% {pad}\n"
+ },
+ {
+  "ext": "proto",
+  "name": "Protocol Buffers",
+  "tpl": "// {meta}\n// message: \"{text}\"\n// {pad}\n"
+ },
+ {
+  "ext": "graphql",
+  "name": "GraphQL",
+  "tpl": "# {meta}\n# {text}\ntype Hello { text: String }\n# {pad}\n"
+ },
+ {
+  "ext": "tf",
+  "name": "Terraform",
+  "tpl": "# {meta}\noutput \"hello\" { value = \"{text}\" }\n# {pad}\n"
+ },
+ {
+  "ext": "vim",
+  "name": "Vim Script",
+  "tpl": "\" {meta}\necho \"{text}\"\n\" {pad}\n"
+ },
+ {
+  "ext": "cmake",
+  "name": "CMake",
+  "tpl": "# {meta}\nmessage(STATUS \"{text}\")\n# {pad}\n"
+ },
+ {
+  "ext": "awk",
+  "name": "Awk",
+  "tpl": "# {meta}\nBEGIN { print \"{text}\" }\n# {pad}\n"
+ },
+ {
+  "ext": "tcl",
+  "name": "Tcl",
+  "tpl": "# {meta}\nputs \"{text}\"\n# {pad}\n"
+ },
+ {
+  "ext": "sol",
+  "name": "Solidity",
+  "tpl": "// {meta}\ncontract Hello { string public h = \"{text}\"; }\n// {pad}\n"
+ },
+ {
+  "ext": "wat",
+  "name": "WebAssembly",
+  "tpl": ";; {meta}\n;; {text}\n(module)\n;; {pad}\n"
+ },
+ {
+  "ext": "nix",
+  "name": "Nix",
+  "tpl": "# {meta}\n{ hello = \"{text}\"; }\n# {pad}\n"
+ },
+ {
+  "ext": "bf",
+  "name": "Brainfuck",
+  "tpl": "{meta}\n{text}\n{pad}\n"
+ }
+]

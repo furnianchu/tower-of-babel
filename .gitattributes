@@ -1,0 +1,876 @@
+# tower-of-babel · Linguist 全量改判机关（由 tools/gen.mjs step1 生成）
+# 只有 programming 类型默认进语言条；detectable 把 data/markup/prose 也拽进来。
+hello/* linguist-detectable=false
+data/* linguist-generated=true
+tools/* linguist-generated=true
+human/* linguist-detectable=false
+
+code/l_1c_enterprise.bsl linguist-detectable
+code/l_2_dimensional_array.2da linguist-detectable
+code/l_4d.babel linguist-language=4D linguist-detectable
+code/l_abap.babel linguist-language=ABAP linguist-detectable
+code/l_abap_cds.asddls linguist-detectable
+code/l_abnf.babel linguist-language=ABNF linguist-detectable
+code/l_ags_script.babel linguist-language=ags linguist-detectable
+code/l_aidl.babel linguist-language=AIDL linguist-detectable
+code/l_al.babel linguist-language=AL linguist-detectable
+code/l_algol.babel linguist-language=ALGOL linguist-detectable
+code/l_ampl.babel linguist-language=AMPL linguist-detectable
+code/l_antlr.babel linguist-language=ANTLR linguist-detectable
+code/l_api_blueprint.apib linguist-detectable
+code/l_apl.babel linguist-language=APL linguist-detectable
+code/l_arm_assembly.babel linguist-language=armasm linguist-detectable
+code/l_asl.babel linguist-language=ASL linguist-detectable
+code/l_asn_1.babel linguist-language=ASN.1 linguist-detectable
+code/l_asp_net.babel linguist-language=ASP.NET linguist-detectable
+code/l_ats.babel linguist-language=ATS linguist-detectable
+code/l_actionscript.babel linguist-language=ActionScript linguist-detectable
+code/l_ada.babel linguist-language=Ada linguist-detectable
+code/l_adblock_filter_list.babel linguist-language=adb linguist-detectable
+code/l_adobe_font_metrics.babel linguist-language=acfm linguist-detectable
+code/l_agda.babel linguist-language=Agda linguist-detectable
+code/l_aiken.babel linguist-language=Aiken linguist-detectable
+code/l_aleo.babel linguist-language=Aleo linguist-detectable
+code/l_alloy.babel linguist-language=Alloy linguist-detectable
+code/l_alpine_abuild.babel linguist-language=abuild linguist-detectable
+code/l_altium_designer.babel linguist-language=altium linguist-detectable
+code/l_angelscript.babel linguist-language=AngelScript linguist-detectable
+code/l_answer_set_programming.lp linguist-detectable
+code/l_ant_build_system.txt linguist-detectable
+code/l_antlers.babel linguist-language=Antlers linguist-detectable
+code/l_apacheconf.babel linguist-language=ApacheConf linguist-detectable
+code/l_apex.babel linguist-language=Apex linguist-detectable
+code/l_apollo_guidance_computer.agc linguist-detectable
+code/l_applescript.babel linguist-language=AppleScript linguist-detectable
+code/l_arc.babel linguist-language=Arc linguist-detectable
+code/l_arkts.babel linguist-language=ArkTS linguist-detectable
+code/l_artistic_style_configuration.babel linguist-language=astyle linguist-detectable
+code/l_asciidoc.babel linguist-language=AsciiDoc linguist-detectable
+code/l_aspectj.babel linguist-language=AspectJ linguist-detectable
+code/l_assembly.babel linguist-language=Assembly linguist-detectable
+code/l_astro.babel linguist-language=Astro linguist-detectable
+code/l_asymptote.babel linguist-language=Asymptote linguist-detectable
+code/l_augeas.babel linguist-language=Augeas linguist-detectable
+code/l_autohotkey.babel linguist-language=AutoHotkey linguist-detectable
+code/l_autoit.babel linguist-language=AutoIt linguist-detectable
+code/l_avisynth.babel linguist-language=AviSynth linguist-detectable
+code/l_avro_idl.avdl linguist-detectable
+code/l_awk.babel linguist-language=Awk linguist-detectable
+code/l_b.babel linguist-language=B linguist-detectable
+code/l_b_formal_method.mch linguist-detectable
+code/l_b4x.babel linguist-language=B4X linguist-detectable
+code/l_baml.babel linguist-language=BAML linguist-detectable
+code/l_basic.babel linguist-language=BASIC linguist-detectable
+code/l_bbc_basic.babel linguist-language=bbcbasic linguist-detectable
+code/l_bbcode.babel linguist-language=BBCode linguist-detectable
+code/l_bird2.babel linguist-language=BIRD2 linguist-detectable
+code/l_bqn.babel linguist-language=BQN linguist-detectable
+code/l_ballerina.babel linguist-language=Ballerina linguist-detectable
+code/l_batchfile.babel linguist-language=Batchfile linguist-detectable
+code/l_beef.babel linguist-language=Beef linguist-detectable
+code/l_befunge.babel linguist-language=Befunge linguist-detectable
+code/l_bend.babel linguist-language=Bend linguist-detectable
+code/l_berry.babel linguist-language=Berry linguist-detectable
+code/l_bibtex.babel linguist-language=BibTeX linguist-detectable
+code/l_bibtex_style.bst linguist-detectable
+code/l_bicep.babel linguist-language=Bicep linguist-detectable
+code/l_bikeshed.babel linguist-language=Bikeshed linguist-detectable
+code/l_bison.babel linguist-language=Bison linguist-detectable
+code/l_bitbake.babel linguist-language=BitBake linguist-detectable
+code/l_blade.babel linguist-language=Blade linguist-detectable
+code/l_blitzbasic.babel linguist-language=BlitzBasic linguist-detectable
+code/l_blitzmax.babel linguist-language=BlitzMax linguist-detectable
+code/l_blueprint.babel linguist-language=Blueprint linguist-detectable
+code/l_bluespec.babel linguist-language=Bluespec linguist-detectable
+code/l_bluespec_bh.babel linguist-language=bh linguist-detectable
+code/l_boo.babel linguist-language=Boo linguist-detectable
+code/l_boogie.babel linguist-language=Boogie linguist-detectable
+code/l_brainfuck.babel linguist-language=Brainfuck linguist-detectable
+code/l_brighterscript.babel linguist-language=BrighterScript linguist-detectable
+code/l_brightscript.babel linguist-language=Brightscript linguist-detectable
+code/l_browserslist.babel linguist-language=Browserslist linguist-detectable
+code/l_bru.babel linguist-language=Bru linguist-detectable
+code/l_buildstream.babel linguist-language=BuildStream linguist-detectable
+code/l_c.babel linguist-language=C linguist-detectable
+code/l_c_2.babel linguist-language=C# linguist-detectable
+code/l_c_3.babel linguist-language=C++ linguist-detectable
+code/l_c_objdump.babel linguist-language=C-ObjDump linguist-detectable
+code/l_c2hs_haskell.babel linguist-language=c2hs linguist-detectable
+code/l_c3.babel linguist-language=C3 linguist-detectable
+code/l_cap_cds.babel linguist-language=cds linguist-detectable
+code/l_cil.babel linguist-language=CIL linguist-detectable
+code/l_clips.babel linguist-language=CLIPS linguist-detectable
+code/l_clle.babel linguist-language=CLLE linguist-detectable
+code/l_cmake.babel linguist-language=CMake linguist-detectable
+code/l_cobol.babel linguist-language=COBOL linguist-detectable
+code/l_codeowners.babel linguist-language=CODEOWNERS linguist-detectable
+code/l_collada.babel linguist-language=COLLADA linguist-detectable
+code/l_cql.babel linguist-language=CQL linguist-detectable
+code/l_cson.babel linguist-language=CSON linguist-detectable
+code/l_css.babel linguist-language=CSS linguist-detectable
+code/l_csv.babel linguist-language=CSV linguist-detectable
+code/l_cue.babel linguist-language=CUE linguist-detectable
+code/l_cweb.babel linguist-language=CWeb linguist-detectable
+code/l_cabal_config.babel linguist-language=Cabal linguist-detectable
+code/l_caddyfile.babel linguist-language=Caddyfile linguist-detectable
+code/l_cadence.babel linguist-language=Cadence linguist-detectable
+code/l_cairo.babel linguist-language=Cairo linguist-detectable
+code/l_cairo_zero.cairo linguist-detectable
+code/l_cameligo.babel linguist-language=CameLIGO linguist-detectable
+code/l_cangjie.babel linguist-language=Cangjie linguist-detectable
+code/l_cap_n_proto.capnp linguist-detectable
+code/l_carbon.babel linguist-language=Carbon linguist-detectable
+code/l_cartocss.babel linguist-language=CartoCSS linguist-detectable
+code/l_cedar.babel linguist-language=Cedar linguist-detectable
+code/l_ceylon.babel linguist-language=Ceylon linguist-detectable
+code/l_chapel.babel linguist-language=Chapel linguist-detectable
+code/l_charity.babel linguist-language=Charity linguist-detectable
+code/l_checksums.babel linguist-language=Checksums linguist-detectable
+code/l_chuck.babel linguist-language=ChucK linguist-detectable
+code/l_circom.babel linguist-language=Circom linguist-detectable
+code/l_cirru.babel linguist-language=Cirru linguist-detectable
+code/l_clarion.babel linguist-language=Clarion linguist-detectable
+code/l_clarity.babel linguist-language=Clarity linguist-detectable
+code/l_classic_asp.babel linguist-language=asp linguist-detectable
+code/l_clean.babel linguist-language=Clean linguist-detectable
+code/l_click.babel linguist-language=Click linguist-detectable
+code/l_clojure.babel linguist-language=Clojure linguist-detectable
+code/l_closure_templates.babel linguist-language=soy linguist-detectable
+code/l_cloud_firestore_security_rules.txt linguist-detectable
+code/l_clue.babel linguist-language=Clue linguist-detectable
+code/l_conll_u.babel linguist-language=CoNLL-U linguist-detectable
+code/l_codeql.babel linguist-language=CodeQL linguist-detectable
+code/l_coffeescript.babel linguist-language=CoffeeScript linguist-detectable
+code/l_coldfusion.babel linguist-language=ColdFusion linguist-detectable
+code/l_coldfusion_cfc.babel linguist-language=cfc linguist-detectable
+code/l_common_lisp.babel linguist-language=lisp linguist-detectable
+code/l_common_workflow_language.babel linguist-language=cwl linguist-detectable
+code/l_compact.babel linguist-language=Compact linguist-detectable
+code/l_component_pascal.cp linguist-detectable
+code/l_cooklang.babel linguist-language=Cooklang linguist-detectable
+code/l_cool.babel linguist-language=Cool linguist-detectable
+code/l_cpp_objdump.babel linguist-language=Cpp-ObjDump linguist-detectable
+code/l_creole.babel linguist-language=Creole linguist-detectable
+code/l_crystal.babel linguist-language=Crystal linguist-detectable
+code/l_csound.babel linguist-language=Csound linguist-detectable
+code/l_csound_document.babel linguist-language=csound-csd linguist-detectable
+code/l_csound_score.babel linguist-language=csound-sco linguist-detectable
+code/l_cuda.babel linguist-language=Cuda linguist-detectable
+code/l_cue_sheet.cue linguist-detectable
+code/l_curry.babel linguist-language=Curry linguist-detectable
+code/l_cycript.babel linguist-language=Cycript linguist-detectable
+code/l_cylc.babel linguist-language=Cylc linguist-detectable
+code/l_cypher.babel linguist-language=Cypher linguist-detectable
+code/l_cython.babel linguist-language=Cython linguist-detectable
+code/l_d.babel linguist-language=D linguist-detectable
+code/l_d_objdump.babel linguist-language=D-ObjDump linguist-detectable
+code/l_d2.babel linguist-language=D2 linguist-detectable
+code/l_dax.babel linguist-language=DAX linguist-detectable
+code/l_digital_command_language.babel linguist-language=dcl linguist-detectable
+code/l_dm.babel linguist-language=DM linguist-detectable
+code/l_dns_zone.zone linguist-detectable
+code/l_dtrace.babel linguist-language=DTrace linguist-detectable
+code/l_dafny.babel linguist-language=Dafny linguist-detectable
+code/l_darcs_patch.babel linguist-language=dpatch linguist-detectable
+code/l_dart.babel linguist-language=Dart linguist-detectable
+code/l_daslang.babel linguist-language=Daslang linguist-detectable
+code/l_dataflex.babel linguist-language=DataFlex linguist-detectable
+code/l_dataweave.babel linguist-language=DataWeave linguist-detectable
+code/l_debian_package_control_file.dsc linguist-detectable
+code/l_denizenscript.babel linguist-language=DenizenScript linguist-detectable
+code/l_device_modeling_language.babel linguist-language=DML linguist-detectable
+code/l_dhall.babel linguist-language=Dhall linguist-detectable
+code/l_diff.babel linguist-language=Diff linguist-detectable
+code/l_directx_3d_file.x linguist-detectable
+code/l_dockerfile.babel linguist-language=Dockerfile linguist-detectable
+code/l_dogescript.babel linguist-language=Dogescript linguist-detectable
+code/l_dotenv.babel linguist-language=Dotenv linguist-detectable
+code/l_dune.babel linguist-language=Dune linguist-detectable
+code/l_dylan.babel linguist-language=Dylan linguist-detectable
+code/l_e.babel linguist-language=E linguist-detectable
+code/l_e_mail.babel linguist-language=E-mail linguist-detectable
+code/l_ebnf.babel linguist-language=EBNF linguist-detectable
+code/l_ecl.babel linguist-language=ECL linguist-detectable
+code/l_eclipse.babel linguist-language=ECLiPSe linguist-detectable
+code/l_ejs.babel linguist-language=EJS linguist-detectable
+code/l_eq.babel linguist-language=EQ linguist-detectable
+code/l_eagle.babel linguist-language=Eagle linguist-detectable
+code/l_earthly.babel linguist-language=Earthly linguist-detectable
+code/l_easycrypt.babel linguist-language=EasyCrypt linguist-detectable
+code/l_easybuild.babel linguist-language=Easybuild linguist-detectable
+code/l_ecere_projects.epj linguist-detectable
+code/l_ecmarkup.babel linguist-language=Ecmarkup linguist-detectable
+code/l_edge.babel linguist-language=Edge linguist-detectable
+code/l_edgeql.babel linguist-language=EdgeQL linguist-detectable
+code/l_editorconfig.babel linguist-language=EditorConfig linguist-detectable
+code/l_edje_data_collection.edc linguist-detectable
+code/l_eiffel.babel linguist-language=Eiffel linguist-detectable
+code/l_elixir.babel linguist-language=Elixir linguist-detectable
+code/l_elm.babel linguist-language=Elm linguist-detectable
+code/l_elvish.babel linguist-language=Elvish linguist-detectable
+code/l_elvish_transcript.txt linguist-detectable
+code/l_emacs_lisp.babel linguist-language=cask linguist-detectable
+code/l_emberscript.babel linguist-language=EmberScript linguist-detectable
+code/l_erlang.babel linguist-language=Erlang linguist-detectable
+code/l_euphoria.babel linguist-language=Euphoria linguist-detectable
+code/l_f.babel linguist-language=F# linguist-detectable
+code/l_f_2.babel linguist-language=fstar linguist-detectable
+code/l_figlet_font.babel linguist-language=FIGfont linguist-detectable
+code/l_firrtl.babel linguist-language=FIRRTL linguist-detectable
+code/l_flux.babel linguist-language=FLUX linguist-detectable
+code/l_fpp.babel linguist-language=FPP linguist-detectable
+code/l_factor.babel linguist-language=Factor linguist-detectable
+code/l_fancy.babel linguist-language=Fancy linguist-detectable
+code/l_fantom.babel linguist-language=Fantom linguist-detectable
+code/l_faust.babel linguist-language=Faust linguist-detectable
+code/l_fennel.babel linguist-language=Fennel linguist-detectable
+code/l_filebench_wml.f linguist-detectable
+code/l_filterscript.babel linguist-language=Filterscript linguist-detectable
+code/l_flatbuffers.babel linguist-language=FlatBuffers linguist-detectable
+code/l_flix.babel linguist-language=Flix linguist-detectable
+code/l_fluent.babel linguist-language=Fluent linguist-detectable
+code/l_formatted.babel linguist-language=Formatted linguist-detectable
+code/l_forth.babel linguist-language=Forth linguist-detectable
+code/l_fortran.babel linguist-language=Fortran linguist-detectable
+code/l_fortran_free_form.babel linguist-language=f90 linguist-detectable
+code/l_freebasic.babel linguist-language=FreeBASIC linguist-detectable
+code/l_freemarker.babel linguist-language=FreeMarker linguist-detectable
+code/l_frege.babel linguist-language=Frege linguist-detectable
+code/l_futhark.babel linguist-language=Futhark linguist-detectable
+code/l_g_code.babel linguist-language=G-code linguist-detectable
+code/l_gaml.babel linguist-language=GAML linguist-detectable
+code/l_gams.babel linguist-language=GAMS linguist-detectable
+code/l_gap.babel linguist-language=GAP linguist-detectable
+code/l_gcc_machine_description.md linguist-detectable
+code/l_gdb.babel linguist-language=GDB linguist-detectable
+code/l_gdscript.babel linguist-language=GDScript linguist-detectable
+code/l_gdshader.babel linguist-language=GDShader linguist-detectable
+code/l_gedcom.babel linguist-language=GEDCOM linguist-detectable
+code/l_glsl.babel linguist-language=GLSL linguist-detectable
+code/l_gn.babel linguist-language=GN linguist-detectable
+code/l_gsc.babel linguist-language=GSC linguist-detectable
+code/l_game_maker_language.gml linguist-detectable
+code/l_gemfile_lock.babel linguist-language=Gemfile.lock linguist-detectable
+code/l_gemini.babel linguist-language=Gemini linguist-detectable
+code/l_genero_4gl.4gl linguist-detectable
+code/l_genero_per.per linguist-detectable
+code/l_genie.babel linguist-language=Genie linguist-detectable
+code/l_genshi.babel linguist-language=Genshi linguist-detectable
+code/l_gentoo_ebuild.ebuild linguist-detectable
+code/l_gentoo_eclass.eclass linguist-detectable
+code/l_gerber_image.babel linguist-language=rs-274x linguist-detectable
+code/l_gettext_catalog.babel linguist-language=pot linguist-detectable
+code/l_gherkin.babel linguist-language=Gherkin linguist-detectable
+code/l_git_attributes.babel linguist-language=gitattributes linguist-detectable
+code/l_git_commit.babel linguist-language=commit linguist-detectable
+code/l_git_config.babel linguist-language=gitconfig linguist-detectable
+code/l_git_revision_list.txt linguist-detectable
+code/l_gleam.babel linguist-language=Gleam linguist-detectable
+code/l_glimmer_js.babel linguist-language=gjs linguist-detectable
+code/l_glimmer_ts.babel linguist-language=gts linguist-detectable
+code/l_glyph.babel linguist-language=Glyph linguist-detectable
+code/l_glyph_bitmap_distribution_format.bdf linguist-detectable
+code/l_gno.babel linguist-language=Gno linguist-detectable
+code/l_gnuplot.babel linguist-language=Gnuplot linguist-detectable
+code/l_go.babel linguist-language=Go linguist-detectable
+code/l_go_checksums.babel linguist-language=go.sum linguist-detectable
+code/l_go_module.babel linguist-language=go.mod linguist-detectable
+code/l_go_template.babel linguist-language=gotmpl linguist-detectable
+code/l_go_workspace.babel linguist-language=go.work linguist-detectable
+code/l_godot_resource.gdnlib linguist-detectable
+code/l_golo.babel linguist-language=Golo linguist-detectable
+code/l_goose.babel linguist-language=Goose linguist-detectable
+code/l_gosu.babel linguist-language=Gosu linguist-detectable
+code/l_grace.babel linguist-language=Grace linguist-detectable
+code/l_gradle.babel linguist-language=Gradle linguist-detectable
+code/l_gradle_kotlin_dsl.gradle.kts linguist-detectable
+code/l_grammatical_framework.babel linguist-language=gf linguist-detectable
+code/l_graph_modeling_language.gml linguist-detectable
+code/l_graphql.babel linguist-language=GraphQL linguist-detectable
+code/l_graphviz_dot.dot linguist-detectable
+code/l_groovy.babel linguist-language=Groovy linguist-detectable
+code/l_groovy_server_pages.babel linguist-language=gsp linguist-detectable
+code/l_gtkrc.babel linguist-language=GtkRC linguist-detectable
+code/l_haproxy.babel linguist-language=HAProxy linguist-detectable
+code/l_hcl.babel linguist-language=HCL linguist-detectable
+code/l_hip.babel linguist-language=HIP linguist-detectable
+code/l_hlasm.babel linguist-language=HLASM linguist-detectable
+code/l_hlsl.babel linguist-language=HLSL linguist-detectable
+code/l_hocon.babel linguist-language=HOCON linguist-detectable
+code/l_html.babel linguist-language=HTML linguist-detectable
+code/l_html_ecr.babel linguist-language=HTML+ECR linguist-detectable
+code/l_html_eex.babel linguist-language=HTML+EEX linguist-detectable
+code/l_html_erb.babel linguist-language=HTML+ERB linguist-detectable
+code/l_html_php.babel linguist-language=HTML+PHP linguist-detectable
+code/l_html_razor.babel linguist-language=HTML+Razor linguist-detectable
+code/l_http.babel linguist-language=HTTP linguist-detectable
+code/l_hxml.babel linguist-language=HXML linguist-detectable
+code/l_hack.babel linguist-language=Hack linguist-detectable
+code/l_haml.babel linguist-language=Haml linguist-detectable
+code/l_handlebars.babel linguist-language=Handlebars linguist-detectable
+code/l_harbour.babel linguist-language=Harbour linguist-detectable
+code/l_hare.babel linguist-language=Hare linguist-detectable
+code/l_haskell.babel linguist-language=Haskell linguist-detectable
+code/l_haxe.babel linguist-language=Haxe linguist-detectable
+code/l_hiveql.babel linguist-language=HiveQL linguist-detectable
+code/l_holyc.babel linguist-language=HolyC linguist-detectable
+code/l_hosts_file.babel linguist-language=hosts linguist-detectable
+code/l_hurl.babel linguist-language=Hurl linguist-detectable
+code/l_hy.babel linguist-language=Hy linguist-detectable
+code/l_hyphy.babel linguist-language=HyPhy linguist-detectable
+code/l_idl.babel linguist-language=IDL linguist-detectable
+code/l_ifc.babel linguist-language=IFC linguist-detectable
+code/l_igor_pro.babel linguist-language=igor linguist-detectable
+code/l_il_assembly.babel linguist-language=ilasm linguist-detectable
+code/l_ini.babel linguist-language=INI linguist-detectable
+code/l_irc_log.babel linguist-language=irc linguist-detectable
+code/l_ispc.babel linguist-language=ISPC linguist-detectable
+code/l_idris.babel linguist-language=Idris linguist-detectable
+code/l_ignore_list.babel linguist-language=ignore linguist-detectable
+code/l_imhex_pattern_language.babel linguist-language=ImHex linguist-detectable
+code/l_imagej_macro.babel linguist-language=ijm linguist-detectable
+code/l_imba.babel linguist-language=Imba linguist-detectable
+code/l_indent_profile.babel linguist-language=indent linguist-detectable
+code/l_inform_7.babel linguist-language=i7 linguist-detectable
+code/l_ink.babel linguist-language=Ink linguist-detectable
+code/l_inno_setup.iss linguist-detectable
+code/l_io.babel linguist-language=Io linguist-detectable
+code/l_ioke.babel linguist-language=Ioke linguist-detectable
+code/l_isabelle.babel linguist-language=Isabelle linguist-detectable
+code/l_isabelle_root.txt linguist-detectable
+code/l_j.babel linguist-language=J linguist-detectable
+code/l_jar_manifest.txt linguist-detectable
+code/l_jass.babel linguist-language=JASS linguist-detectable
+code/l_jcl.babel linguist-language=JCL linguist-detectable
+code/l_jflex.babel linguist-language=JFlex linguist-detectable
+code/l_json.babel linguist-language=JSON linguist-detectable
+code/l_json_with_comments.babel linguist-language=jsonc linguist-detectable
+code/l_json5.babel linguist-language=JSON5 linguist-detectable
+code/l_jsonld.babel linguist-language=JSONLD linguist-detectable
+code/l_jsoniq.babel linguist-language=JSONiq linguist-detectable
+code/l_jac.babel linguist-language=Jac linguist-detectable
+code/l_jai.babel linguist-language=Jai linguist-detectable
+code/l_janet.babel linguist-language=Janet linguist-detectable
+code/l_jasmin.babel linguist-language=Jasmin linguist-detectable
+code/l_java.babel linguist-language=Java linguist-detectable
+code/l_java_properties.properties linguist-detectable
+code/l_java_server_pages.babel linguist-language=jsp linguist-detectable
+code/l_java_template_engine.babel linguist-language=jte linguist-detectable
+code/l_javascript.babel linguist-language=JavaScript linguist-detectable
+code/l_javascript_erb.babel linguist-language=JavaScript+ERB linguist-detectable
+code/l_jest_snapshot.snap linguist-detectable
+code/l_jetbrains_mps.babel linguist-language=mps linguist-detectable
+code/l_jinja.babel linguist-language=Jinja linguist-detectable
+code/l_jison.babel linguist-language=Jison linguist-detectable
+code/l_jison_lex.jisonlex linguist-detectable
+code/l_jolie.babel linguist-language=Jolie linguist-detectable
+code/l_jsonnet.babel linguist-language=Jsonnet linguist-detectable
+code/l_julia.babel linguist-language=Julia linguist-detectable
+code/l_julia_repl.txt linguist-detectable
+code/l_jupyter_notebook.ipynb linguist-detectable
+code/l_just.babel linguist-language=Just linguist-detectable
+code/l_kcl.babel linguist-language=KCL linguist-detectable
+code/l_kdl.babel linguist-language=KDL linguist-detectable
+code/l_kframework.babel linguist-language=KFramework linguist-detectable
+code/l_krl.babel linguist-language=KRL linguist-detectable
+code/l_kaitai_struct.babel linguist-language=ksy linguist-detectable
+code/l_kakounescript.babel linguist-language=KakouneScript linguist-detectable
+code/l_kerml.babel linguist-language=KerML linguist-detectable
+code/l_kerboscript.babel linguist-language=KerboScript linguist-detectable
+code/l_kicad_layout.babel linguist-language=pcbnew linguist-detectable
+code/l_kicad_legacy_layout.brd linguist-detectable
+code/l_kicad_schematic.kicad_sch linguist-detectable
+code/l_kickstart.babel linguist-language=Kickstart linguist-detectable
+code/l_kit.babel linguist-language=Kit linguist-detectable
+code/l_kolmafia_ash.ash linguist-detectable
+code/l_koka.babel linguist-language=Koka linguist-detectable
+code/l_kotlin.babel linguist-language=Kotlin linguist-detectable
+code/l_kusto.babel linguist-language=Kusto linguist-detectable
+code/l_lfe.babel linguist-language=LFE linguist-detectable
+code/l_llvm.babel linguist-language=LLVM linguist-detectable
+code/l_llvm_tablegen.babel linguist-language=tablegen linguist-detectable
+code/l_lolcode.babel linguist-language=LOLCODE linguist-detectable
+code/l_lsl.babel linguist-language=LSL linguist-detectable
+code/l_ltspice_symbol.asy linguist-detectable
+code/l_labview.babel linguist-language=LabVIEW linguist-detectable
+code/l_lambdapi.babel linguist-language=Lambdapi linguist-detectable
+code/l_langium.babel linguist-language=Langium linguist-detectable
+code/l_lark.babel linguist-language=Lark linguist-detectable
+code/l_lasso.babel linguist-language=Lasso linguist-detectable
+code/l_latte.babel linguist-language=Latte linguist-detectable
+code/l_lean.babel linguist-language=Lean linguist-detectable
+code/l_lean_4.babel linguist-language=lean4 linguist-detectable
+code/l_leo.babel linguist-language=Leo linguist-detectable
+code/l_less.babel linguist-language=Less linguist-detectable
+code/l_lex.babel linguist-language=Lex linguist-detectable
+code/l_ligolang.babel linguist-language=LigoLANG linguist-detectable
+code/l_lilypond.babel linguist-language=LilyPond linguist-detectable
+code/l_limbo.babel linguist-language=Limbo linguist-detectable
+code/l_linear_programming.lp linguist-detectable
+code/l_linker_script.ld linguist-detectable
+code/l_linux_kernel_module.mod linguist-detectable
+code/l_liquid.babel linguist-language=Liquid linguist-detectable
+code/l_liquidsoap.babel linguist-language=Liquidsoap linguist-detectable
+code/l_literate_agda.lagda linguist-detectable
+code/l_literate_coffeescript.babel linguist-language=litcoffee linguist-detectable
+code/l_literate_haskell.babel linguist-language=lhaskell linguist-detectable
+code/l_livecode_script.livecodescript linguist-detectable
+code/l_livescript.babel linguist-language=LiveScript linguist-detectable
+code/l_lobster.babel linguist-language=Lobster linguist-detectable
+code/l_logos.babel linguist-language=Logos linguist-detectable
+code/l_logtalk.babel linguist-language=Logtalk linguist-detectable
+code/l_lookml.babel linguist-language=LookML linguist-detectable
+code/l_loomscript.babel linguist-language=LoomScript linguist-detectable
+code/l_lua.babel linguist-language=Lua linguist-detectable
+code/l_luau.babel linguist-language=Luau linguist-detectable
+code/l_lumerical_script.lsf linguist-detectable
+code/l_m.babel linguist-language=M linguist-detectable
+code/l_m3u.babel linguist-language=M3U linguist-detectable
+code/l_m4.babel linguist-language=M4 linguist-detectable
+code/l_m4sugar.babel linguist-language=M4Sugar linguist-detectable
+code/l_matlab.babel linguist-language=MATLAB linguist-detectable
+code/l_maxscript.babel linguist-language=MAXScript linguist-detectable
+code/l_mdx.babel linguist-language=MDX linguist-detectable
+code/l_metafont.babel linguist-language=METAFONT linguist-detectable
+code/l_mlir.babel linguist-language=MLIR linguist-detectable
+code/l_mql4.babel linguist-language=MQL4 linguist-detectable
+code/l_mql5.babel linguist-language=MQL5 linguist-detectable
+code/l_mtml.babel linguist-language=MTML linguist-detectable
+code/l_muf.babel linguist-language=MUF linguist-detectable
+code/l_macaulay2.babel linguist-language=Macaulay2 linguist-detectable
+code/l_makefile.babel linguist-language=Makefile linguist-detectable
+code/l_mako.babel linguist-language=Mako linguist-detectable
+code/l_maple.babel linguist-language=Maple linguist-detectable
+code/l_markdown.babel linguist-language=Markdown linguist-detectable
+code/l_marko.babel linguist-language=Marko linguist-detectable
+code/l_mask.babel linguist-language=Mask linguist-detectable
+code/l_mathematical_programming_system.mps linguist-detectable
+code/l_maven_pom.txt linguist-detectable
+code/l_max.babel linguist-language=Max linguist-detectable
+code/l_metta.babel linguist-language=MeTTa linguist-detectable
+code/l_mercury.babel linguist-language=Mercury linguist-detectable
+code/l_mermaid.babel linguist-language=Mermaid linguist-detectable
+code/l_meson.babel linguist-language=Meson linguist-detectable
+code/l_metapost.babel linguist-language=MetaPost linguist-detectable
+code/l_metal.babel linguist-language=Metal linguist-detectable
+code/l_microsoft_developer_studio_project.dsp linguist-detectable
+code/l_microsoft_visual_studio_solution.sln linguist-detectable
+code/l_minid.babel linguist-language=MiniD linguist-detectable
+code/l_miniscript.babel linguist-language=MiniScript linguist-detectable
+code/l_miniyaml.babel linguist-language=MiniYAML linguist-detectable
+code/l_minizinc.babel linguist-language=MiniZinc linguist-detectable
+code/l_minizinc_data.dzn linguist-detectable
+code/l_mint.babel linguist-language=Mint linguist-detectable
+code/l_mirah.babel linguist-language=Mirah linguist-detectable
+code/l_modelica.babel linguist-language=Modelica linguist-detectable
+code/l_modula_2.babel linguist-language=Modula-2 linguist-detectable
+code/l_modula_3.babel linguist-language=Modula-3 linguist-detectable
+code/l_module_management_system.mms linguist-detectable
+code/l_mojo.babel linguist-language=Mojo linguist-detectable
+code/l_monkey.babel linguist-language=Monkey linguist-detectable
+code/l_monkey_c.mc linguist-detectable
+code/l_moocode.babel linguist-language=Moocode linguist-detectable
+code/l_moonbit.babel linguist-language=MoonBit linguist-detectable
+code/l_moonscript.babel linguist-language=MoonScript linguist-detectable
+code/l_motoko.babel linguist-language=Motoko linguist-detectable
+code/l_motorola_68k_assembly.babel linguist-language=m68k linguist-detectable
+code/l_move.babel linguist-language=Move linguist-detectable
+code/l_muse.babel linguist-language=Muse linguist-detectable
+code/l_mustache.babel linguist-language=Mustache linguist-detectable
+code/l_myghty.babel linguist-language=Myghty linguist-detectable
+code/l_nasl.babel linguist-language=NASL linguist-detectable
+code/l_ncl.babel linguist-language=NCL linguist-detectable
+code/l_neon.babel linguist-language=NEON linguist-detectable
+code/l_nl.babel linguist-language=NL linguist-detectable
+code/l_nmodl.babel linguist-language=NMODL linguist-detectable
+code/l_npm_config.babel linguist-language=npmrc linguist-detectable
+code/l_nsis.babel linguist-language=NSIS linguist-detectable
+code/l_nwscript.babel linguist-language=NWScript linguist-detectable
+code/l_nasal.babel linguist-language=Nasal linguist-detectable
+code/l_nearley.babel linguist-language=Nearley linguist-detectable
+code/l_nemerle.babel linguist-language=Nemerle linguist-detectable
+code/l_netlinx.babel linguist-language=NetLinx linguist-detectable
+code/l_netlinx_erb.babel linguist-language=NetLinx+ERB linguist-detectable
+code/l_netlogo.babel linguist-language=NetLogo linguist-detectable
+code/l_newlisp.babel linguist-language=NewLisp linguist-detectable
+code/l_nextflow.babel linguist-language=Nextflow linguist-detectable
+code/l_nginx.babel linguist-language=Nginx linguist-detectable
+code/l_nickel.babel linguist-language=Nickel linguist-detectable
+code/l_nim.babel linguist-language=Nim linguist-detectable
+code/l_ninja.babel linguist-language=Ninja linguist-detectable
+code/l_nit.babel linguist-language=Nit linguist-detectable
+code/l_nix.babel linguist-language=Nix linguist-detectable
+code/l_noir.babel linguist-language=Noir linguist-detectable
+code/l_nu.babel linguist-language=Nu linguist-detectable
+code/l_numpy.babel linguist-language=NumPy linguist-detectable
+code/l_nunjucks.babel linguist-language=Nunjucks linguist-detectable
+code/l_nushell.babel linguist-language=Nushell linguist-detectable
+code/l_oasv2_json.babel linguist-language=OASv2-json linguist-detectable
+code/l_oasv2_yaml.babel linguist-language=OASv2-yaml linguist-detectable
+code/l_oasv3_json.babel linguist-language=OASv3-json linguist-detectable
+code/l_oasv3_yaml.babel linguist-language=OASv3-yaml linguist-detectable
+code/l_ocaml.babel linguist-language=OCaml linguist-detectable
+code/l_omnet_msg.babel linguist-language=omnetpp-msg linguist-detectable
+code/l_omnet_ned.babel linguist-language=omnetpp-ned linguist-detectable
+code/l_oberon.babel linguist-language=Oberon linguist-detectable
+code/l_objdump.babel linguist-language=ObjDump linguist-detectable
+code/l_object_data_instance_notation.odin linguist-detectable
+code/l_objectscript.babel linguist-language=ObjectScript linguist-detectable
+code/l_objective_c.babel linguist-language=Objective-C linguist-detectable
+code/l_objective_c_2.babel linguist-language=Objective-C++ linguist-detectable
+code/l_objective_j.babel linguist-language=Objective-J linguist-detectable
+code/l_odin.babel linguist-language=Odin linguist-detectable
+code/l_omgrofl.babel linguist-language=Omgrofl linguist-detectable
+code/l_opa.babel linguist-language=Opa linguist-detectable
+code/l_opal.babel linguist-language=Opal linguist-detectable
+code/l_open_policy_agent.rego linguist-detectable
+code/l_openapi_specification_v2.babel linguist-language=oasv2 linguist-detectable
+code/l_openapi_specification_v3.babel linguist-language=oasv3 linguist-detectable
+code/l_opencl.babel linguist-language=OpenCL linguist-detectable
+code/l_openedge_abl.babel linguist-language=progress linguist-detectable
+code/l_openqasm.babel linguist-language=OpenQASM linguist-detectable
+code/l_openrc_runscript.babel linguist-language=openrc linguist-detectable
+code/l_openscad.babel linguist-language=OpenSCAD linguist-detectable
+code/l_openstep_property_list.plist linguist-detectable
+code/l_opentype_feature_file.babel linguist-language=AFDKO linguist-detectable
+code/l_option_list.babel linguist-language=opts linguist-detectable
+code/l_org.babel linguist-language=Org linguist-detectable
+code/l_overpy.babel linguist-language=OverPy linguist-detectable
+code/l_overpassql.babel linguist-language=OverpassQL linguist-detectable
+code/l_ox.babel linguist-language=Ox linguist-detectable
+code/l_oxygene.babel linguist-language=Oxygene linguist-detectable
+code/l_oz.babel linguist-language=Oz linguist-detectable
+code/l_p4.babel linguist-language=P4 linguist-detectable
+code/l_pddl.babel linguist-language=PDDL linguist-detectable
+code/l_peg_js.babel linguist-language=PEG.js linguist-detectable
+code/l_php.babel linguist-language=PHP linguist-detectable
+code/l_pl_i.babel linguist-language=PL/I linguist-detectable
+code/l_plsql.babel linguist-language=PLSQL linguist-detectable
+code/l_plpgsql.babel linguist-language=PLpgSQL linguist-detectable
+code/l_pov_ray_sdl.babel linguist-language=pov-ray linguist-detectable
+code/l_pact.babel linguist-language=Pact linguist-detectable
+code/l_pan.babel linguist-language=Pan linguist-detectable
+code/l_papyrus.babel linguist-language=Papyrus linguist-detectable
+code/l_parrot.babel linguist-language=Parrot linguist-detectable
+code/l_parrot_assembly.babel linguist-language=pasm linguist-detectable
+code/l_parrot_internal_representation.babel linguist-language=pir linguist-detectable
+code/l_pascal.babel linguist-language=Pascal linguist-detectable
+code/l_pawn.babel linguist-language=Pawn linguist-detectable
+code/l_pep8.babel linguist-language=Pep8 linguist-detectable
+code/l_perl.babel linguist-language=Perl linguist-detectable
+code/l_pic.babel linguist-language=Pic linguist-detectable
+code/l_pickle.babel linguist-language=Pickle linguist-detectable
+code/l_picolisp.babel linguist-language=PicoLisp linguist-detectable
+code/l_piglatin.babel linguist-language=PigLatin linguist-detectable
+code/l_pike.babel linguist-language=Pike linguist-detectable
+code/l_pip_requirements.txt linguist-detectable
+code/l_pkl.babel linguist-language=Pkl linguist-detectable
+code/l_plantuml.babel linguist-language=PlantUML linguist-detectable
+code/l_pod.babel linguist-language=Pod linguist-detectable
+code/l_pod_6.pod linguist-detectable
+code/l_pogoscript.babel linguist-language=PogoScript linguist-detectable
+code/l_polar.babel linguist-language=Polar linguist-detectable
+code/l_pony.babel linguist-language=Pony linguist-detectable
+code/l_portugol.babel linguist-language=Portugol linguist-detectable
+code/l_postcss.babel linguist-language=PostCSS linguist-detectable
+code/l_postscript.babel linguist-language=PostScript linguist-detectable
+code/l_power_query.babel linguist-language=powerquery linguist-detectable
+code/l_powerbuilder.babel linguist-language=PowerBuilder linguist-detectable
+code/l_powershell.babel linguist-language=PowerShell linguist-detectable
+code/l_praat.babel linguist-language=Praat linguist-detectable
+code/l_prisma.babel linguist-language=Prisma linguist-detectable
+code/l_pro_c.pc linguist-detectable
+code/l_processing.babel linguist-language=Processing linguist-detectable
+code/l_procfile.babel linguist-language=Procfile linguist-detectable
+code/l_proguard.babel linguist-language=Proguard linguist-detectable
+code/l_prolog.babel linguist-language=Prolog linguist-detectable
+code/l_promela.babel linguist-language=Promela linguist-detectable
+code/l_propeller_spin.spin linguist-detectable
+code/l_protocol_buffer.babel linguist-language=proto linguist-detectable
+code/l_protocol_buffer_text_format.textproto linguist-detectable
+code/l_public_key.asc linguist-detectable
+code/l_pug.babel linguist-language=Pug linguist-detectable
+code/l_puppet.babel linguist-language=Puppet linguist-detectable
+code/l_pure_data.pd linguist-detectable
+code/l_purebasic.babel linguist-language=PureBasic linguist-detectable
+code/l_purescript.babel linguist-language=PureScript linguist-detectable
+code/l_pyret.babel linguist-language=Pyret linguist-detectable
+code/l_python.babel linguist-language=Python linguist-detectable
+code/l_python_console.babel linguist-language=pycon linguist-detectable
+code/l_python_traceback.pytb linguist-detectable
+code/l_q.babel linguist-language=Q# linguist-detectable
+code/l_qml.babel linguist-language=QML linguist-detectable
+code/l_qmake.babel linguist-language=QMake linguist-detectable
+code/l_qt_script.qs linguist-detectable
+code/l_quake.babel linguist-language=Quake linguist-detectable
+code/l_quakec.babel linguist-language=QuakeC linguist-detectable
+code/l_quartus_simulation_ip.sip linguist-detectable
+code/l_quickbasic.babel linguist-language=QuickBASIC linguist-detectable
+code/l_quint.babel linguist-language=Quint linguist-detectable
+code/l_r.babel linguist-language=R linguist-detectable
+code/l_raml.babel linguist-language=RAML linguist-detectable
+code/l_rascript.babel linguist-language=RAScript linguist-detectable
+code/l_rbs.babel linguist-language=RBS linguist-detectable
+code/l_rdoc.babel linguist-language=RDoc linguist-detectable
+code/l_realbasic.babel linguist-language=REALbasic linguist-detectable
+code/l_rexx.babel linguist-language=REXX linguist-detectable
+code/l_rmarkdown.babel linguist-language=RMarkdown linguist-detectable
+code/l_ron.babel linguist-language=RON linguist-detectable
+code/l_ros_interface.babel linguist-language=rosmsg linguist-detectable
+code/l_rpc.babel linguist-language=RPC linguist-detectable
+code/l_rpgle.babel linguist-language=RPGLE linguist-detectable
+code/l_rpm_spec.babel linguist-language=specfile linguist-detectable
+code/l_runoff.babel linguist-language=RUNOFF linguist-detectable
+code/l_racket.babel linguist-language=Racket linguist-detectable
+code/l_ragel.babel linguist-language=Ragel linguist-detectable
+code/l_raku.babel linguist-language=Raku linguist-detectable
+code/l_rascal.babel linguist-language=Rascal linguist-detectable
+code/l_raw_token_data.babel linguist-language=raw linguist-detectable
+code/l_rescript.babel linguist-language=ReScript linguist-detectable
+code/l_readline_config.babel linguist-language=inputrc linguist-detectable
+code/l_reason.babel linguist-language=Reason linguist-detectable
+code/l_reasonligo.babel linguist-language=ReasonLIGO linguist-detectable
+code/l_rebol.babel linguist-language=Rebol linguist-detectable
+code/l_record_jar.txt linguist-detectable
+code/l_red.babel linguist-language=Red linguist-detectable
+code/l_redcode.babel linguist-language=Redcode linguist-detectable
+code/l_redirect_rules.babel linguist-language=redirects linguist-detectable
+code/l_redscript.babel linguist-language=Redscript linguist-detectable
+code/l_regular_expression.babel linguist-language=regexp linguist-detectable
+code/l_ren_py.babel linguist-language=Ren'Py linguist-detectable
+code/l_renderscript.babel linguist-language=RenderScript linguist-detectable
+code/l_rez.babel linguist-language=Rez linguist-detectable
+code/l_rhai.babel linguist-language=Rhai linguist-detectable
+code/l_rich_text_format.rtf linguist-detectable
+code/l_ring.babel linguist-language=Ring linguist-detectable
+code/l_riot.babel linguist-language=Riot linguist-detectable
+code/l_robotframework.babel linguist-language=RobotFramework linguist-detectable
+code/l_robots_exclusion_rules.babel linguist-language=robots linguist-detectable
+code/l_roc.babel linguist-language=Roc linguist-detectable
+code/l_rocq_prover.babel linguist-language=coq linguist-detectable
+code/l_roff.babel linguist-language=Roff linguist-detectable
+code/l_roff_manpage.1 linguist-detectable
+code/l_rouge.babel linguist-language=Rouge linguist-detectable
+code/l_routeros_script.rsc linguist-detectable
+code/l_ruby.babel linguist-language=Ruby linguist-detectable
+code/l_rust.babel linguist-language=Rust linguist-detectable
+code/l_sas.babel linguist-language=SAS linguist-detectable
+code/l_scss.babel linguist-language=SCSS linguist-detectable
+code/l_selinux_policy.babel linguist-language=sepolicy linguist-detectable
+code/l_sip.babel linguist-language=SIP linguist-detectable
+code/l_smt.babel linguist-language=SMT linguist-detectable
+code/l_sparql.babel linguist-language=SPARQL linguist-detectable
+code/l_sqf.babel linguist-language=SQF linguist-detectable
+code/l_sql.babel linguist-language=SQL linguist-detectable
+code/l_sqlpl.babel linguist-language=SQLPL linguist-detectable
+code/l_srecode_template.srt linguist-detectable
+code/l_ssh_config.babel linguist-language=sshconfig linguist-detectable
+code/l_star.babel linguist-language=STAR linguist-detectable
+code/l_step.babel linguist-language=STEP linguist-detectable
+code/l_stl.babel linguist-language=STL linguist-detectable
+code/l_ston.babel linguist-language=STON linguist-detectable
+code/l_svg.babel linguist-language=SVG linguist-detectable
+code/l_swig.babel linguist-language=SWIG linguist-detectable
+code/l_sage.babel linguist-language=Sage linguist-detectable
+code/l_sail.babel linguist-language=Sail linguist-detectable
+code/l_salt.babel linguist-language=Salt linguist-detectable
+code/l_sass.babel linguist-language=Sass linguist-detectable
+code/l_scala.babel linguist-language=Scala linguist-detectable
+code/l_scaml.babel linguist-language=Scaml linguist-detectable
+code/l_scenic.babel linguist-language=Scenic linguist-detectable
+code/l_scheme.babel linguist-language=Scheme linguist-detectable
+code/l_scilab.babel linguist-language=Scilab linguist-detectable
+code/l_self.babel linguist-language=Self linguist-detectable
+code/l_shaderlab.babel linguist-language=ShaderLab linguist-detectable
+code/l_shell.babel linguist-language=Shell linguist-detectable
+code/l_shellcheck_config.babel linguist-language=shellcheckrc linguist-detectable
+code/l_shellsession.babel linguist-language=ShellSession linguist-detectable
+code/l_shen.babel linguist-language=Shen linguist-detectable
+code/l_sieve.babel linguist-language=Sieve linguist-detectable
+code/l_silverstripe_templates.ss linguist-detectable
+code/l_simple_file_verification.babel linguist-language=sfv linguist-detectable
+code/l_singularity.babel linguist-language=Singularity linguist-detectable
+code/l_skip.babel linguist-language=Skip linguist-detectable
+code/l_skript.babel linguist-language=Skript linguist-detectable
+code/l_slang.babel linguist-language=Slang linguist-detectable
+code/l_slash.babel linguist-language=Slash linguist-detectable
+code/l_slice.babel linguist-language=Slice linguist-detectable
+code/l_slim.babel linguist-language=Slim linguist-detectable
+code/l_slint.babel linguist-language=Slint linguist-detectable
+code/l_smpl.babel linguist-language=SmPL linguist-detectable
+code/l_smali.babel linguist-language=Smali linguist-detectable
+code/l_smalltalk.babel linguist-language=Smalltalk linguist-detectable
+code/l_smarty.babel linguist-language=Smarty linguist-detectable
+code/l_smithy.babel linguist-language=Smithy linguist-detectable
+code/l_snakemake.babel linguist-language=Snakemake linguist-detectable
+code/l_solidity.babel linguist-language=Solidity linguist-detectable
+code/l_soong.babel linguist-language=Soong linguist-detectable
+code/l_sourcepawn.babel linguist-language=SourcePawn linguist-detectable
+code/l_spicedb_schema.zed linguist-detectable
+code/l_spline_font_database.sfd linguist-detectable
+code/l_squirrel.babel linguist-language=Squirrel linguist-detectable
+code/l_stan.babel linguist-language=Stan linguist-detectable
+code/l_standard_ml.babel linguist-language=sml linguist-detectable
+code/l_starlark.babel linguist-language=Starlark linguist-detectable
+code/l_stata.babel linguist-language=Stata linguist-detectable
+code/l_stringtemplate.babel linguist-language=StringTemplate linguist-detectable
+code/l_stylus.babel linguist-language=Stylus linguist-detectable
+code/l_subrip_text.srt linguist-detectable
+code/l_sugarss.babel linguist-language=SugarSS linguist-detectable
+code/l_supercollider.babel linguist-language=SuperCollider linguist-detectable
+code/l_surrealql.babel linguist-language=SurrealQL linguist-detectable
+code/l_survex_data.svx linguist-detectable
+code/l_svelte.babel linguist-language=Svelte linguist-detectable
+code/l_sway.babel linguist-language=Sway linguist-detectable
+code/l_sweave.babel linguist-language=Sweave linguist-detectable
+code/l_swift.babel linguist-language=Swift linguist-detectable
+code/l_sysml.babel linguist-language=SysML linguist-detectable
+code/l_systemverilog.babel linguist-language=SystemVerilog linguist-detectable
+code/l_ti_program.8xp linguist-detectable
+code/l_tl_verilog.babel linguist-language=TL-Verilog linguist-detectable
+code/l_tla.babel linguist-language=TLA linguist-detectable
+code/l_tmdl.babel linguist-language=TMDL linguist-detectable
+code/l_toml.babel linguist-language=TOML linguist-detectable
+code/l_tsplib_data.tsp linguist-detectable
+code/l_tsql.babel linguist-language=TSQL linguist-detectable
+code/l_tsrx.babel linguist-language=TSRX linguist-detectable
+code/l_tsv.babel linguist-language=TSV linguist-detectable
+code/l_tsx.babel linguist-language=TSX linguist-detectable
+code/l_txl.babel linguist-language=TXL linguist-detectable
+code/l_tact.babel linguist-language=Tact linguist-detectable
+code/l_talon.babel linguist-language=Talon linguist-detectable
+code/l_tape.babel linguist-language=Tape linguist-detectable
+code/l_tcl.babel linguist-language=Tcl linguist-detectable
+code/l_tcsh.babel linguist-language=Tcsh linguist-detectable
+code/l_tex.babel linguist-language=TeX linguist-detectable
+code/l_tea.babel linguist-language=Tea linguist-detectable
+code/l_teal.babel linguist-language=Teal linguist-detectable
+code/l_terra.babel linguist-language=Terra linguist-detectable
+code/l_terraform_template.tftpl linguist-detectable
+code/l_texinfo.babel linguist-language=Texinfo linguist-detectable
+code/l_text.babel linguist-language=Text linguist-detectable
+code/l_textgrid.babel linguist-language=TextGrid linguist-detectable
+code/l_textmate_properties.babel linguist-language=tm-properties linguist-detectable
+code/l_textile.babel linguist-language=Textile linguist-detectable
+code/l_thrift.babel linguist-language=Thrift linguist-detectable
+code/l_toit.babel linguist-language=Toit linguist-detectable
+code/l_tolk.babel linguist-language=Tolk linguist-detectable
+code/l_tor_config.babel linguist-language=torrc linguist-detectable
+code/l_tree_sitter_query.babel linguist-language=tsq linguist-detectable
+code/l_turing.babel linguist-language=Turing linguist-detectable
+code/l_turtle.babel linguist-language=Turtle linguist-detectable
+code/l_twig.babel linguist-language=Twig linguist-detectable
+code/l_type_language.babel linguist-language=tl linguist-detectable
+code/l_typescript.babel linguist-language=TypeScript linguist-detectable
+code/l_typespec.babel linguist-language=TypeSpec linguist-detectable
+code/l_typst.babel linguist-language=Typst linguist-detectable
+code/l_uiua.babel linguist-language=Uiua linguist-detectable
+code/l_unified_parallel_c.upc linguist-detectable
+code/l_unity3d_asset.anim linguist-detectable
+code/l_unix_assembly.babel linguist-language=gas linguist-detectable
+code/l_uno.babel linguist-language=Uno linguist-detectable
+code/l_unrealscript.babel linguist-language=UnrealScript linguist-detectable
+code/l_untyped_plutus_core.uplc linguist-detectable
+code/l_urweb.babel linguist-language=UrWeb linguist-detectable
+code/l_v.babel linguist-language=V linguist-detectable
+code/l_vba.babel linguist-language=VBA linguist-detectable
+code/l_vbscript.babel linguist-language=VBScript linguist-detectable
+code/l_vcl.babel linguist-language=VCL linguist-detectable
+code/l_vhdl.babel linguist-language=VHDL linguist-detectable
+code/l_vala.babel linguist-language=Vala linguist-detectable
+code/l_valve_data_format.babel linguist-language=keyvalues linguist-detectable
+code/l_velocity_template_language.babel linguist-language=vtl linguist-detectable
+code/l_vento.babel linguist-language=Vento linguist-detectable
+code/l_verilog.babel linguist-language=Verilog linguist-detectable
+code/l_verse.babel linguist-language=Verse linguist-detectable
+code/l_veryl.babel linguist-language=Veryl linguist-detectable
+code/l_vespa_schema_definition.babel linguist-language=vespa linguist-detectable
+code/l_vim_help_file.babel linguist-language=help linguist-detectable
+code/l_vim_snippet.babel linguist-language=SnipMate linguist-detectable
+code/l_vim_script.babel linguist-language=vim linguist-detectable
+code/l_vim9_script.babel linguist-language=vim9 linguist-detectable
+code/l_visual_basic_net.babel linguist-language=vbnet linguist-detectable
+code/l_visual_basic_6_0.babel linguist-language=vb6 linguist-detectable
+code/l_volt.babel linguist-language=Volt linguist-detectable
+code/l_vue.babel linguist-language=Vue linguist-detectable
+code/l_vyper.babel linguist-language=Vyper linguist-detectable
+code/l_wdl.babel linguist-language=WDL linguist-detectable
+code/l_wesl.babel linguist-language=WESL linguist-detectable
+code/l_wgsl.babel linguist-language=WGSL linguist-detectable
+code/l_wavefront_material.mtl linguist-detectable
+code/l_wavefront_object.obj linguist-detectable
+code/l_web_ontology_language.owl linguist-detectable
+code/l_webassembly.babel linguist-language=WebAssembly linguist-detectable
+code/l_webassembly_interface_type.babel linguist-language=wit linguist-detectable
+code/l_webidl.babel linguist-language=WebIDL linguist-detectable
+code/l_webvtt.babel linguist-language=WebVTT linguist-detectable
+code/l_wget_config.babel linguist-language=wgetrc linguist-detectable
+code/l_whiley.babel linguist-language=Whiley linguist-detectable
+code/l_wikitext.babel linguist-language=Wikitext linguist-detectable
+code/l_win32_message_file.mc linguist-detectable
+code/l_windows_registry_entries.reg linguist-detectable
+code/l_witcher_script.ws linguist-detectable
+code/l_wolfram_language.babel linguist-language=mathematica linguist-detectable
+code/l_wollok.babel linguist-language=Wollok linguist-detectable
+code/l_world_of_warcraft_addon_data.toc linguist-detectable
+code/l_wren.babel linguist-language=Wren linguist-detectable
+code/l_x_bitmap.babel linguist-language=xbm linguist-detectable
+code/l_x_font_directory_index.txt linguist-detectable
+code/l_x_pixmap.babel linguist-language=xpm linguist-detectable
+code/l_x10.babel linguist-language=X10 linguist-detectable
+code/l_xc.babel linguist-language=XC linguist-detectable
+code/l_xcompose.babel linguist-language=XCompose linguist-detectable
+code/l_xml.babel linguist-language=XML linguist-detectable
+code/l_xml_property_list.plist linguist-detectable
+code/l_xpages.babel linguist-language=XPages linguist-detectable
+code/l_xproc.babel linguist-language=XProc linguist-detectable
+code/l_xquery.babel linguist-language=XQuery linguist-detectable
+code/l_xs.babel linguist-language=XS linguist-detectable
+code/l_xslt.babel linguist-language=XSLT linguist-detectable
+code/l_xmake.babel linguist-language=Xmake linguist-detectable
+code/l_xojo.babel linguist-language=Xojo linguist-detectable
+code/l_xonsh.babel linguist-language=Xonsh linguist-detectable
+code/l_xtend.babel linguist-language=Xtend linguist-detectable
+code/l_yaml.babel linguist-language=YAML linguist-detectable
+code/l_yang.babel linguist-language=YANG linguist-detectable
+code/l_yara.babel linguist-language=YARA linguist-detectable
+code/l_yasnippet.babel linguist-language=YASnippet linguist-detectable
+code/l_yacc.babel linguist-language=Yacc linguist-detectable
+code/l_yul.babel linguist-language=Yul linguist-detectable
+code/l_zap.babel linguist-language=ZAP linguist-detectable
+code/l_zil.babel linguist-language=ZIL linguist-detectable
+code/l_zeek.babel linguist-language=Zeek linguist-detectable
+code/l_zenscript.babel linguist-language=ZenScript linguist-detectable
+code/l_zephir.babel linguist-language=Zephir linguist-detectable
+code/l_zig.babel linguist-language=Zig linguist-detectable
+code/l_zimpl.babel linguist-language=Zimpl linguist-detectable
+code/l_zmodel.babel linguist-language=Zmodel linguist-detectable
+code/l_curl_config.babel linguist-language=curlrc linguist-detectable
+code/l_crontab.babel linguist-language=crontab linguist-detectable
+code/l_desktop.babel linguist-language=desktop linguist-detectable
+code/l_dircolors.babel linguist-language=dircolors linguist-detectable
+code/l_ec.babel linguist-language=eC linguist-detectable
+code/l_edn.babel linguist-language=edn linguist-detectable
+code/l_env_spec.babel linguist-language=env-spec linguist-detectable
+code/l_fish.babel linguist-language=fish linguist-detectable
+code/l_hoon.babel linguist-language=hoon linguist-detectable
+code/l_icalendar.babel linguist-language=iCalendar linguist-detectable
+code/l_jq.babel linguist-language=jq linguist-detectable
+code/l_kvlang.babel linguist-language=kvlang linguist-detectable
+code/l_lsfusion.babel linguist-language=lsFusion linguist-detectable
+code/l_mirc_script.mrc linguist-detectable
+code/l_mcfunction.babel linguist-language=mcfunction linguist-detectable
+code/l_mdsvex.babel linguist-language=mdsvex linguist-detectable
+code/l_mupad.babel linguist-language=mupad linguist-detectable
+code/l_nanorc.babel linguist-language=nanorc linguist-detectable
+code/l_nesc.babel linguist-language=nesC linguist-detectable
+code/l_ooc.babel linguist-language=ooc linguist-detectable
+code/l_pkg_config.babel linguist-language=pkg-config linguist-detectable
+code/l_q_2.babel linguist-language=q linguist-detectable
+code/l_restructuredtext.babel linguist-language=reStructuredText linguist-detectable
+code/l_sed.babel linguist-language=sed linguist-detectable
+code/l_templ.babel linguist-language=templ linguist-detectable
+code/l_ucode.babel linguist-language=ucode linguist-detectable
+code/l_vcard.babel linguist-language=vCard linguist-detectable
+code/l_wisp.babel linguist-language=wisp linguist-detectable
+code/l_xbase.babel linguist-language=xBase linguist-detectable
